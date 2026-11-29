@@ -1,0 +1,12 @@
+{"title": "GEOGRAFIE QUIZ", "subtitle": "Nur 1 % schaffen Level 10", "questions": [
+{"type":"text","q":"Welches Land hat die Form eines Stiefels?","options":["Spanien","Griechenland","Italien"],"answer":2},
+{"type":"text","q":"Auf welchem Kontinent liegt Kenia?","options":["Afrika","Asien","Südamerika"],"answer":0},
+{"type":"text","q":"Welcher Fluss fließt durch Kairo?","options":["Euphrat","Nil","Niger"],"answer":1},
+{"type":"text","q":"Welche Stadt liegt auf zwei Kontinenten?","options":["Athen","Kairo","Istanbul"],"answer":2},
+{"type":"text","q":"Welcher Ozean liegt zwischen Afrika und Australien?","options":["Indischer Ozean","Pazifik","Atlantik"],"answer":0},
+{"type":"text","q":"Welche Wüste liegt in der Mongolei und China?","options":["Atacama","Gobi","Kalahari"],"answer":1},
+{"type":"text","q":"Welcher Fluss mündet bei New Orleans ins Meer?","options":["Missouri","Colorado","Mississippi"],"answer":2},
+{"type":"text","q":"Welche Inselgruppe gehört zu Ecuador?","options":["Galápagos","Azoren","Kanaren"],"answer":0},
+{"type":"text","q":"Welcher Fluss bildet die Grenze zwischen USA und Mexiko?","options":["Colorado","Rio Grande","Pecos"],"answer":1},
+{"type":"text","q":"Welches ist das größte Binnenland der Welt?","options":["Mongolei","Tschad","Kasachstan"],"answer":2}
+]}

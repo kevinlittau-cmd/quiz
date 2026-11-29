@@ -1,0 +1,12 @@
+{"title": "WAS HEISST DAS?", "subtitle": "Nur 1 % schaffen Level 10", "questions": [
+{"type":"text","q":"Was heißt Apfel auf Englisch?","options":["Pear","Apple","Peach"],"answer":1},
+{"type":"text","q":"Was heißt Tschüss auf Italienisch?","options":["Ciao","Adiós","Au revoir"],"answer":0},
+{"type":"text","q":"Was heißt Katze auf Spanisch?","options":["Chat","Gatto","Gato"],"answer":2},
+{"type":"text","q":"Was heißt Wasser auf Französisch?","options":["Eau","Agua","Acqua"],"answer":0},
+{"type":"text","q":"Was heißt Brot auf Italienisch?","options":["Pain","Pane","Pan"],"answer":1},
+{"type":"text","q":"Was heißt Hund auf Spanisch?","options":["Cane","Chien","Perro"],"answer":2},
+{"type":"text","q":"Was heißt Ja auf Russisch?","options":["Net","Da","Tak"],"answer":1},
+{"type":"text","q":"Was heißt Eins auf Japanisch?","options":["Ichi","Ni","San"],"answer":0},
+{"type":"text","q":"Was heißt Wasser auf Russisch?","options":["Dobro","Wasa","Woda"],"answer":2},
+{"type":"text","q":"Was heißt Wasser auf Japanisch?","options":["Sake","Mizu","Kawa"],"answer":1}
+]}

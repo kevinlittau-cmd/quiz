@@ -695,5 +695,39 @@
    "In welcher Stadt wurde Beethoven geboren? Bonn",
    "Bei welcher Stadt steht die Wartburg? Eisenach"
   ]
+ },
+ {
+  "datum": "2026-11-29",
+  "thema": "Sprachen",
+  "datei": "quizzes/2026-11-29_sprachen.json",
+  "fragen": [
+   "Was heißt Apfel auf Englisch? Apple",
+   "Was heißt Tschüss auf Italienisch? Ciao",
+   "Was heißt Katze auf Spanisch? Gato",
+   "Was heißt Wasser auf Französisch? Eau",
+   "Was heißt Brot auf Italienisch? Pane",
+   "Was heißt Hund auf Spanisch? Perro",
+   "Was heißt Ja auf Russisch? Da",
+   "Was heißt Eins auf Japanisch? Ichi",
+   "Was heißt Wasser auf Russisch? Woda",
+   "Was heißt Wasser auf Japanisch? Mizu"
+  ]
+ },
+ {
+  "datum": "2026-11-29",
+  "thema": "Geografie",
+  "datei": "quizzes/2026-11-29_geografie.json",
+  "fragen": [
+   "Welches Land hat die Form eines Stiefels? Italien",
+   "Auf welchem Kontinent liegt Kenia? Afrika",
+   "Welcher Fluss fließt durch Kairo? Nil",
+   "Welche Stadt liegt auf zwei Kontinenten? Istanbul",
+   "Welcher Ozean liegt zwischen Afrika und Australien? Indischer Ozean",
+   "Welche Wüste liegt in der Mongolei und China? Gobi",
+   "Welcher Fluss mündet bei New Orleans ins Meer? Mississippi",
+   "Welche Inselgruppe gehört zu Ecuador? Galápagos",
+   "Welcher Fluss bildet die Grenze zwischen USA und Mexiko? Rio Grande",
+   "Welches ist das größte Binnenland der Welt? Kasachstan"
+  ]
  }
 ]
