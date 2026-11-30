@@ -729,5 +729,39 @@
    "Welcher Fluss bildet die Grenze zwischen USA und Mexiko? Rio Grande",
    "Welches ist das größte Binnenland der Welt? Kasachstan"
   ]
+ },
+ {
+  "datum": "2026-11-30",
+  "thema": "Essen und Länder",
+  "datei": "quizzes/2026-11-30_essen.json",
+  "fragen": [
+   "Aus welchem Land stammt Lasagne? Italien",
+   "Aus welchem Land stammt der Burrito? Mexiko",
+   "Aus welchem Land stammt das Baguette? Frankreich",
+   "Aus welchem Land stammt Feta? Griechenland",
+   "Aus welchem Land stammt Gouda? Niederlande",
+   "Aus welchem Land stammt Dim Sum? China",
+   "Aus welchem Land stammt Tortilla de patatas? Spanien",
+   "Aus welchem Land stammt Kaiserschmarrn? Österreich",
+   "Aus welchem Land stammt Ceviche? Peru",
+   "Aus welchem Land stammt Hákarl? Island"
+  ]
+ },
+ {
+  "datum": "2026-11-30",
+  "thema": "Tiere",
+  "datei": "quizzes/2026-11-30_tiere.json",
+  "fragen": [
+   "Welches Tier hat einen sehr langen Hals? Giraffe",
+   "Welches Tier trägt sein Haus auf dem Rücken? Schnecke",
+   "Wie nennt man ein junges Reh? Kitz",
+   "Was frisst ein Großer Panda hauptsächlich? Bambus",
+   "Welches dieser Tiere ist eine Amphibie? Frosch",
+   "Wie heißt das männliche Pferd? Hengst",
+   "Wie heißt die männliche Honigbiene? Drohne",
+   "Welches ist die größte Raubkatze? Tiger",
+   "Wie viele Zehen hat ein Strauß pro Fuß? 2",
+   "Welches Tier hat würfelförmigen Kot? Wombat"
+  ]
  }
 ]

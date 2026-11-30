@@ -1,0 +1,106 @@
+{
+ "title": "ESSEN UND LÄNDER",
+ "subtitle": "Nur 1 % schaffen Level 10",
+ "questions": [
+  {
+   "type": "text",
+   "q": "Aus welchem Land stammt Lasagne?",
+   "options": [
+    "Italien",
+    "Frankreich",
+    "Spanien"
+   ],
+   "answer": 0
+  },
+  {
+   "type": "text",
+   "q": "Aus welchem Land stammt der Burrito?",
+   "options": [
+    "Spanien",
+    "Brasilien",
+    "Mexiko"
+   ],
+   "answer": 2
+  },
+  {
+   "type": "text",
+   "q": "Aus welchem Land stammt das Baguette?",
+   "options": [
+    "Italien",
+    "Frankreich",
+    "Belgien"
+   ],
+   "answer": 1
+  },
+  {
+   "type": "text",
+   "q": "Aus welchem Land stammt Feta?",
+   "options": [
+    "Griechenland",
+    "Spanien",
+    "Frankreich"
+   ],
+   "answer": 0
+  },
+  {
+   "type": "text",
+   "q": "Aus welchem Land stammt Gouda?",
+   "options": [
+    "Belgien",
+    "Dänemark",
+    "Niederlande"
+   ],
+   "answer": 2
+  },
+  {
+   "type": "text",
+   "q": "Aus welchem Land stammt Dim Sum?",
+   "options": [
+    "Japan",
+    "China",
+    "Vietnam"
+   ],
+   "answer": 1
+  },
+  {
+   "type": "text",
+   "q": "Aus welchem Land stammt Tortilla de patatas?",
+   "options": [
+    "Mexiko",
+    "Portugal",
+    "Spanien"
+   ],
+   "answer": 2
+  },
+  {
+   "type": "text",
+   "q": "Aus welchem Land stammt Kaiserschmarrn?",
+   "options": [
+    "Österreich",
+    "Deutschland",
+    "Schweiz"
+   ],
+   "answer": 0
+  },
+  {
+   "type": "text",
+   "q": "Aus welchem Land stammt Ceviche?",
+   "options": [
+    "Brasilien",
+    "Peru",
+    "Argentinien"
+   ],
+   "answer": 1
+  },
+  {
+   "type": "text",
+   "q": "Aus welchem Land stammt Hákarl?",
+   "options": [
+    "Norwegen",
+    "Finnland",
+    "Island"
+   ],
+   "answer": 2
+  }
+ ]
+}

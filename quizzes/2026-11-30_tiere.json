@@ -1,0 +1,106 @@
+{
+ "title": "TIER QUIZ",
+ "subtitle": "Nur 1 % schaffen Level 10",
+ "questions": [
+  {
+   "type": "text",
+   "q": "Welches Tier hat einen sehr langen Hals?",
+   "options": [
+    "Zebra",
+    "Giraffe",
+    "Nashorn"
+   ],
+   "answer": 1
+  },
+  {
+   "type": "text",
+   "q": "Welches Tier trägt sein Haus auf dem Rücken?",
+   "options": [
+    "Schnecke",
+    "Igel",
+    "Maulwurf"
+   ],
+   "answer": 0
+  },
+  {
+   "type": "text",
+   "q": "Wie nennt man ein junges Reh?",
+   "options": [
+    "Fohlen",
+    "Ferkel",
+    "Kitz"
+   ],
+   "answer": 2
+  },
+  {
+   "type": "text",
+   "q": "Was frisst ein Großer Panda hauptsächlich?",
+   "options": [
+    "Bambus",
+    "Fisch",
+    "Beeren"
+   ],
+   "answer": 0
+  },
+  {
+   "type": "text",
+   "q": "Welches dieser Tiere ist eine Amphibie?",
+   "options": [
+    "Eidechse",
+    "Frosch",
+    "Schildkröte"
+   ],
+   "answer": 1
+  },
+  {
+   "type": "text",
+   "q": "Wie heißt das männliche Pferd?",
+   "options": [
+    "Stute",
+    "Bulle",
+    "Hengst"
+   ],
+   "answer": 2
+  },
+  {
+   "type": "text",
+   "q": "Wie heißt die männliche Honigbiene?",
+   "options": [
+    "Drohne",
+    "Königin",
+    "Arbeiterin"
+   ],
+   "answer": 0
+  },
+  {
+   "type": "text",
+   "q": "Welches ist die größte Raubkatze?",
+   "options": [
+    "Löwe",
+    "Tiger",
+    "Jaguar"
+   ],
+   "answer": 1
+  },
+  {
+   "type": "text",
+   "q": "Wie viele Zehen hat ein Strauß pro Fuß?",
+   "options": [
+    "3",
+    "4",
+    "2"
+   ],
+   "answer": 2
+  },
+  {
+   "type": "text",
+   "q": "Welches Tier hat würfelförmigen Kot?",
+   "options": [
+    "Koala",
+    "Wombat",
+    "Känguru"
+   ],
+   "answer": 1
+  }
+ ]
+}
