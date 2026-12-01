@@ -1,0 +1,106 @@
+{
+ "title": "SPORT REGELN",
+ "subtitle": "Nur 1 % schaffen Level 10",
+ "questions": [
+  {
+   "type": "text",
+   "q": "Beachvolleyball: Wie viele Spieler pro Team?",
+   "options": [
+    "2",
+    "3",
+    "4"
+   ],
+   "answer": 0
+  },
+  {
+   "type": "text",
+   "q": "Welche Karte bedeutet im Fußball Platzverweis?",
+   "options": [
+    "Gelb",
+    "Blau",
+    "Rot"
+   ],
+   "answer": 2
+  },
+  {
+   "type": "text",
+   "q": "Feldhockey: Wie viele Spieler pro Team im Feld?",
+   "options": [
+    "9",
+    "11",
+    "12"
+   ],
+   "answer": 1
+  },
+  {
+   "type": "text",
+   "q": "Bundesliga: Wie viele Punkte gibt ein Sieg?",
+   "options": [
+    "3",
+    "2",
+    "4"
+   ],
+   "answer": 0
+  },
+  {
+   "type": "text",
+   "q": "Was gehört NICHT zum Triathlon?",
+   "options": [
+    "Schwimmen",
+    "Rudern",
+    "Laufen"
+   ],
+   "answer": 1
+  },
+  {
+   "type": "text",
+   "q": "Profiboxen Männer: Wie lang ist eine Runde?",
+   "options": [
+    "2 Minuten",
+    "5 Minuten",
+    "3 Minuten"
+   ],
+   "answer": 2
+  },
+  {
+   "type": "text",
+   "q": "Wie hoch hängt ein Basketballkorb?",
+   "options": [
+    "3,05 m",
+    "2,85 m",
+    "3,25 m"
+   ],
+   "answer": 0
+  },
+  {
+   "type": "text",
+   "q": "Tennis: Wie heißt ein unerreichter Aufschlag?",
+   "options": [
+    "Break",
+    "Let",
+    "Ass"
+   ],
+   "answer": 2
+  },
+  {
+   "type": "text",
+   "q": "Golf: Wie heißen 2 Schläge unter Par?",
+   "options": [
+    "Birdie",
+    "Eagle",
+    "Albatros"
+   ],
+   "answer": 1
+  },
+  {
+   "type": "text",
+   "q": "Wie breit ist ein Fußballtor?",
+   "options": [
+    "7,50 m",
+    "7,32 m",
+    "7,20 m"
+   ],
+   "answer": 1
+  }
+ ]
+}

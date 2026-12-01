@@ -1,0 +1,106 @@
+{
+ "title": "ALLGEMEINWISSEN",
+ "subtitle": "Nur 1 % schaffen Level 10",
+ "questions": [
+  {
+   "type": "text",
+   "q": "Wie viele Seiten hat ein Dreieck?",
+   "options": [
+    "3",
+    "4",
+    "5"
+   ],
+   "answer": 0
+  },
+  {
+   "type": "text",
+   "q": "Wie viele Tage hat der Januar?",
+   "options": [
+    "30",
+    "28",
+    "31"
+   ],
+   "answer": 2
+  },
+  {
+   "type": "text",
+   "q": "Welche Farbe entsteht aus Rot und Gelb?",
+   "options": [
+    "Lila",
+    "Orange",
+    "Braun"
+   ],
+   "answer": 1
+  },
+  {
+   "type": "text",
+   "q": "Wie viele Minuten hat ein Tag?",
+   "options": [
+    "1440",
+    "1240",
+    "1640"
+   ],
+   "answer": 0
+  },
+  {
+   "type": "text",
+   "q": "Wer schrieb „Die Räuber“?",
+   "options": [
+    "Goethe",
+    "Schiller",
+    "Lessing"
+   ],
+   "answer": 1
+  },
+  {
+   "type": "text",
+   "q": "Wie heißt die Währung der Schweiz?",
+   "options": [
+    "Euro",
+    "Krone",
+    "Franken"
+   ],
+   "answer": 2
+  },
+  {
+   "type": "text",
+   "q": "Wer malte „Die Erschaffung Adams“?",
+   "options": [
+    "Michelangelo",
+    "Raffael",
+    "Leonardo"
+   ],
+   "answer": 0
+  },
+  {
+   "type": "text",
+   "q": "Welche römische Zahl steht für 100?",
+   "options": [
+    "L",
+    "M",
+    "C"
+   ],
+   "answer": 2
+  },
+  {
+   "type": "text",
+   "q": "Schach: Mit wie vielen Figuren startet man?",
+   "options": [
+    "12",
+    "16",
+    "18"
+   ],
+   "answer": 1
+  },
+  {
+   "type": "text",
+   "q": "Wer komponierte „Der Ring des Nibelungen“?",
+   "options": [
+    "Verdi",
+    "Strauss",
+    "Wagner"
+   ],
+   "answer": 2
+  }
+ ]
+}

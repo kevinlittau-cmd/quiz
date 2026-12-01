@@ -763,5 +763,39 @@
    "Wie viele Zehen hat ein Strauß pro Fuß? 2",
    "Welches Tier hat würfelförmigen Kot? Wombat"
   ]
+ },
+ {
+  "datum": "2026-12-01",
+  "thema": "Allgemeinwissen",
+  "datei": "quizzes/2026-12-01_allgemeinwissen.json",
+  "fragen": [
+   "Wie viele Seiten hat ein Dreieck? 3",
+   "Wie viele Tage hat der Januar? 31",
+   "Welche Farbe entsteht aus Rot und Gelb? Orange",
+   "Wie viele Minuten hat ein Tag? 1440",
+   "Wer schrieb „Die Räuber“? Schiller",
+   "Wie heißt die Währung der Schweiz? Franken",
+   "Wer malte „Die Erschaffung Adams“? Michelangelo",
+   "Welche römische Zahl steht für 100? C",
+   "Schach: Mit wie vielen Figuren startet man? 16",
+   "Wer komponierte „Der Ring des Nibelungen“? Wagner"
+  ]
+ },
+ {
+  "datum": "2026-12-01",
+  "thema": "Sport Regeln",
+  "datei": "quizzes/2026-12-01_sport.json",
+  "fragen": [
+   "Beachvolleyball: Wie viele Spieler pro Team? 2",
+   "Welche Karte bedeutet im Fußball Platzverweis? Rot",
+   "Feldhockey: Wie viele Spieler pro Team im Feld? 11",
+   "Bundesliga: Wie viele Punkte gibt ein Sieg? 3",
+   "Was gehört NICHT zum Triathlon? Rudern",
+   "Profiboxen Männer: Wie lang ist eine Runde? 3 Minuten",
+   "Wie hoch hängt ein Basketballkorb? 3,05 m",
+   "Tennis: Wie heißt ein unerreichter Aufschlag? Ass",
+   "Golf: Wie heißen 2 Schläge unter Par? Eagle",
+   "Wie breit ist ein Fußballtor? 7,32 m"
+  ]
  }
 ]
