@@ -1,0 +1,106 @@
+{
+ "title": "FILM QUIZ",
+ "subtitle": "Nur 1 % schaffen Level 10",
+ "questions": [
+  {
+   "type": "text",
+   "q": "Was für ein Tier ist Bambi?",
+   "options": [
+    "Hase",
+    "Reh",
+    "Fuchs"
+   ],
+   "answer": 1
+  },
+  {
+   "type": "text",
+   "q": "Wie heißt Nemos Vater in „Findet Nemo“?",
+   "options": [
+    "Dorie",
+    "Bruce",
+    "Marlin"
+   ],
+   "answer": 2
+  },
+  {
+   "type": "text",
+   "q": "Was für ein Tier ist Balu im „Dschungelbuch“?",
+   "options": [
+    "Bär",
+    "Tiger",
+    "Panther"
+   ],
+   "answer": 0
+  },
+  {
+   "type": "text",
+   "q": "Wer ist Schulleiter von Hogwarts?",
+   "options": [
+    "Hagrid",
+    "Dumbledore",
+    "Filch"
+   ],
+   "answer": 1
+  },
+  {
+   "type": "text",
+   "q": "Was für ein Tier ist Remy in „Ratatouille“?",
+   "options": [
+    "Maus",
+    "Hamster",
+    "Ratte"
+   ],
+   "answer": 2
+  },
+  {
+   "type": "text",
+   "q": "In welcher Stadt lebt Spider-Man?",
+   "options": [
+    "New York",
+    "Chicago",
+    "Los Angeles"
+   ],
+   "answer": 0
+  },
+  {
+   "type": "text",
+   "q": "Wie heißt das Raumschiff von Han Solo?",
+   "options": [
+    "Enterprise",
+    "Millennium Falke",
+    "Todesstern"
+   ],
+   "answer": 1
+  },
+  {
+   "type": "text",
+   "q": "Welchen Cocktail bestellt James Bond?",
+   "options": [
+    "Mojito",
+    "Piña Colada",
+    "Martini"
+   ],
+   "answer": 2
+  },
+  {
+   "type": "text",
+   "q": "Wer führte Regie bei „Pulp Fiction“?",
+   "options": [
+    "Quentin Tarantino",
+    "Martin Scorsese",
+    "Guy Ritchie"
+   ],
+   "answer": 0
+  },
+  {
+   "type": "text",
+   "q": "Wann war die erste Oscarverleihung?",
+   "options": [
+    "1927",
+    "1929",
+    "1935"
+   ],
+   "answer": 1
+  }
+ ]
+}

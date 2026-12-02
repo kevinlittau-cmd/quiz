@@ -797,5 +797,39 @@
    "Golf: Wie heißen 2 Schläge unter Par? Eagle",
    "Wie breit ist ein Fußballtor? 7,32 m"
   ]
+ },
+ {
+  "datum": "2026-12-02",
+  "thema": "Wissenschaft",
+  "datei": "quizzes/2026-12-02_wissenschaft.json",
+  "fragen": [
+   "Wie viele Beine hat ein Insekt? 6",
+   "Welche Farbe hat der Blattfarbstoff Chlorophyll? Grün",
+   "Was misst ein Thermometer? Temperatur",
+   "Welcher Planet ist der Sonne am zweitnächsten? Venus",
+   "Welches Element hat das chemische Zeichen C? Kohlenstoff",
+   "Worin misst man elektrischen Widerstand? Ohm",
+   "Wie heißt der größte Mond des Saturn? Titan",
+   "Welchen pH Wert hat reines Wasser bei 25 °C? 7",
+   "Welches Element hat das chemische Zeichen Pb? Blei",
+   "Welches Edelgas hat die Ordnungszahl 10? Neon"
+  ]
+ },
+ {
+  "datum": "2026-12-02",
+  "thema": "Film",
+  "datei": "quizzes/2026-12-02_film.json",
+  "fragen": [
+   "Was für ein Tier ist Bambi? Reh",
+   "Wie heißt Nemos Vater in „Findet Nemo“? Marlin",
+   "Was für ein Tier ist Balu im „Dschungelbuch“? Bär",
+   "Wer ist Schulleiter von Hogwarts? Dumbledore",
+   "Was für ein Tier ist Remy in „Ratatouille“? Ratte",
+   "In welcher Stadt lebt Spider-Man? New York",
+   "Wie heißt das Raumschiff von Han Solo? Millennium Falke",
+   "Welchen Cocktail bestellt James Bond? Martini",
+   "Wer führte Regie bei „Pulp Fiction“? Quentin Tarantino",
+   "Wann war die erste Oscarverleihung? 1929"
+  ]
  }
 ]

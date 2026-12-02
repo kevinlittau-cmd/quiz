@@ -1,0 +1,106 @@
+{
+ "title": "WISSENSCHAFT QUIZ",
+ "subtitle": "Nur 1 % schaffen Level 10",
+ "questions": [
+  {
+   "type": "text",
+   "q": "Wie viele Beine hat ein Insekt?",
+   "options": [
+    "8",
+    "6",
+    "4"
+   ],
+   "answer": 1
+  },
+  {
+   "type": "text",
+   "q": "Welche Farbe hat der Blattfarbstoff Chlorophyll?",
+   "options": [
+    "Grün",
+    "Gelb",
+    "Rot"
+   ],
+   "answer": 0
+  },
+  {
+   "type": "text",
+   "q": "Was misst ein Thermometer?",
+   "options": [
+    "Luftdruck",
+    "Feuchtigkeit",
+    "Temperatur"
+   ],
+   "answer": 2
+  },
+  {
+   "type": "text",
+   "q": "Welcher Planet ist der Sonne am zweitnächsten?",
+   "options": [
+    "Mars",
+    "Venus",
+    "Erde"
+   ],
+   "answer": 1
+  },
+  {
+   "type": "text",
+   "q": "Welches Element hat das chemische Zeichen C?",
+   "options": [
+    "Kohlenstoff",
+    "Calcium",
+    "Chlor"
+   ],
+   "answer": 0
+  },
+  {
+   "type": "text",
+   "q": "Worin misst man elektrischen Widerstand?",
+   "options": [
+    "Ampere",
+    "Watt",
+    "Ohm"
+   ],
+   "answer": 2
+  },
+  {
+   "type": "text",
+   "q": "Wie heißt der größte Mond des Saturn?",
+   "options": [
+    "Europa",
+    "Ganymed",
+    "Titan"
+   ],
+   "answer": 2
+  },
+  {
+   "type": "text",
+   "q": "Welchen pH Wert hat reines Wasser bei 25 °C?",
+   "options": [
+    "5",
+    "7",
+    "9"
+   ],
+   "answer": 1
+  },
+  {
+   "type": "text",
+   "q": "Welches Element hat das chemische Zeichen Pb?",
+   "options": [
+    "Blei",
+    "Platin",
+    "Phosphor"
+   ],
+   "answer": 0
+  },
+  {
+   "type": "text",
+   "q": "Welches Edelgas hat die Ordnungszahl 10?",
+   "options": [
+    "Argon",
+    "Helium",
+    "Neon"
+   ],
+   "answer": 2
+  }
+ ]
+}
