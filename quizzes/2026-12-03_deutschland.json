@@ -1,0 +1,106 @@
+{
+ "title": "DEUTSCHLAND QUIZ",
+ "subtitle": "Nur 1 % schaffen Level 10",
+ "questions": [
+  {
+   "type": "text",
+   "q": "Welche Farbe haben deutsche Briefkästen?",
+   "options": [
+    "Rot",
+    "Gelb",
+    "Blau"
+   ],
+   "answer": 1
+  },
+  {
+   "type": "text",
+   "q": "In welchem Gebäude tagt der Bundestag?",
+   "options": [
+    "Kanzleramt",
+    "Schloss Bellevue",
+    "Reichstagsgebäude"
+   ],
+   "answer": 2
+  },
+  {
+   "type": "text",
+   "q": "Was ist die Hauptstadt von Sachsen?",
+   "options": [
+    "Dresden",
+    "Leipzig",
+    "Chemnitz"
+   ],
+   "answer": 0
+  },
+  {
+   "type": "text",
+   "q": "Welcher Fluss fließt durch München?",
+   "options": [
+    "Donau",
+    "Isar",
+    "Inn"
+   ],
+   "answer": 1
+  },
+  {
+   "type": "text",
+   "q": "Zu welchem Bundesland gehört Sylt?",
+   "options": [
+    "Schleswig-Holstein",
+    "Niedersachsen",
+    "Hamburg"
+   ],
+   "answer": 0
+  },
+  {
+   "type": "text",
+   "q": "Was ist die Hauptstadt von Rheinland-Pfalz?",
+   "options": [
+    "Koblenz",
+    "Trier",
+    "Mainz"
+   ],
+   "answer": 2
+  },
+  {
+   "type": "text",
+   "q": "Welches Bundesland hat die meisten Einwohner?",
+   "options": [
+    "Bayern",
+    "Nordrhein-Westfalen",
+    "Baden-Württemberg"
+   ],
+   "answer": 1
+  },
+  {
+   "type": "text",
+   "q": "Was ist die Hauptstadt von Brandenburg?",
+   "options": [
+    "Potsdam",
+    "Cottbus",
+    "Frankfurt (Oder)"
+   ],
+   "answer": 0
+  },
+  {
+   "type": "text",
+   "q": "In welchem Jahr wurde die DDR gegründet?",
+   "options": [
+    "1945",
+    "1953",
+    "1949"
+   ],
+   "answer": 2
+  },
+  {
+   "type": "text",
+   "q": "In welcher Stadt wurde Goethe geboren?",
+   "options": [
+    "Weimar",
+    "Frankfurt am Main",
+    "Leipzig"
+   ],
+   "answer": 1
+  }
+ ]
+}

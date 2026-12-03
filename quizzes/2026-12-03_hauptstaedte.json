@@ -1,0 +1,106 @@
+{
+ "title": "ERRATE DIE HAUPTSTADT",
+ "subtitle": "Nur 1 % schaffen Level 10",
+ "questions": [
+  {
+   "type": "text",
+   "q": "Was ist die Hauptstadt von Belgien?",
+   "options": [
+    "Brüssel",
+    "Antwerpen",
+    "Brügge"
+   ],
+   "answer": 0
+  },
+  {
+   "type": "text",
+   "q": "Was ist die Hauptstadt von Finnland?",
+   "options": [
+    "Turku",
+    "Helsinki",
+    "Tampere"
+   ],
+   "answer": 1
+  },
+  {
+   "type": "text",
+   "q": "Was ist die Hauptstadt von Thailand?",
+   "options": [
+    "Phuket",
+    "Pattaya",
+    "Bangkok"
+   ],
+   "answer": 2
+  },
+  {
+   "type": "text",
+   "q": "Was ist die Hauptstadt von Mexiko?",
+   "options": [
+    "Mexiko-Stadt",
+    "Cancún",
+    "Guadalajara"
+   ],
+   "answer": 0
+  },
+  {
+   "type": "text",
+   "q": "Was ist die Hauptstadt von Island?",
+   "options": [
+    "Akureyri",
+    "Nuuk",
+    "Reykjavík"
+   ],
+   "answer": 2
+  },
+  {
+   "type": "text",
+   "q": "Was ist die Hauptstadt von Peru?",
+   "options": [
+    "Cusco",
+    "Lima",
+    "Quito"
+   ],
+   "answer": 1
+  },
+  {
+   "type": "text",
+   "q": "Was ist die Hauptstadt von Rumänien?",
+   "options": [
+    "Bukarest",
+    "Budapest",
+    "Belgrad"
+   ],
+   "answer": 0
+  },
+  {
+   "type": "text",
+   "q": "Was ist die Hauptstadt von Chile?",
+   "options": [
+    "Valparaíso",
+    "Montevideo",
+    "Santiago"
+   ],
+   "answer": 2
+  },
+  {
+   "type": "text",
+   "q": "Was ist die Hauptstadt der Mongolei?",
+   "options": [
+    "Almaty",
+    "Ulan-Bator",
+    "Taschkent"
+   ],
+   "answer": 1
+  },
+  {
+   "type": "text",
+   "q": "Was ist die Hauptstadt von Bhutan?",
+   "options": [
+    "Thimphu",
+    "Kathmandu",
+    "Paro"
+   ],
+   "answer": 0
+  }
+ ]
+}

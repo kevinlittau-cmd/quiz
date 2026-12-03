@@ -831,5 +831,39 @@
    "Wer führte Regie bei „Pulp Fiction“? Quentin Tarantino",
    "Wann war die erste Oscarverleihung? 1929"
   ]
+ },
+ {
+  "datum": "2026-12-03",
+  "thema": "Hauptstädte",
+  "datei": "quizzes/2026-12-03_hauptstaedte.json",
+  "fragen": [
+   "Was ist die Hauptstadt von Belgien? Brüssel",
+   "Was ist die Hauptstadt von Finnland? Helsinki",
+   "Was ist die Hauptstadt von Thailand? Bangkok",
+   "Was ist die Hauptstadt von Mexiko? Mexiko-Stadt",
+   "Was ist die Hauptstadt von Island? Reykjavík",
+   "Was ist die Hauptstadt von Peru? Lima",
+   "Was ist die Hauptstadt von Rumänien? Bukarest",
+   "Was ist die Hauptstadt von Chile? Santiago",
+   "Was ist die Hauptstadt der Mongolei? Ulan-Bator",
+   "Was ist die Hauptstadt von Bhutan? Thimphu"
+  ]
+ },
+ {
+  "datum": "2026-12-03",
+  "thema": "Deutschland",
+  "datei": "quizzes/2026-12-03_deutschland.json",
+  "fragen": [
+   "Welche Farbe haben deutsche Briefkästen? Gelb",
+   "In welchem Gebäude tagt der Bundestag? Reichstagsgebäude",
+   "Was ist die Hauptstadt von Sachsen? Dresden",
+   "Welcher Fluss fließt durch München? Isar",
+   "Zu welchem Bundesland gehört Sylt? Schleswig-Holstein",
+   "Was ist die Hauptstadt von Rheinland-Pfalz? Mainz",
+   "Welches Bundesland hat die meisten Einwohner? Nordrhein-Westfalen",
+   "Was ist die Hauptstadt von Brandenburg? Potsdam",
+   "In welchem Jahr wurde die DDR gegründet? 1949",
+   "In welcher Stadt wurde Goethe geboren? Frankfurt am Main"
+  ]
  }
 ]
