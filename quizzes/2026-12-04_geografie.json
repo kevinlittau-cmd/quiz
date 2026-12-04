@@ -1,0 +1,106 @@
+{
+ "title": "GEOGRAFIE QUIZ",
+ "subtitle": "Nur 1 % schaffen Level 10",
+ "questions": [
+  {
+   "type": "text",
+   "q": "Auf welchem Kontinent liegt Indien?",
+   "options": [
+    "Afrika",
+    "Asien",
+    "Europa"
+   ],
+   "answer": 1
+  },
+  {
+   "type": "text",
+   "q": "Welcher Fluss fließt durch Wien?",
+   "options": [
+    "Rhein",
+    "Elbe",
+    "Donau"
+   ],
+   "answer": 2
+  },
+  {
+   "type": "text",
+   "q": "Welcher ist der kleinste Ozean?",
+   "options": [
+    "Arktischer Ozean",
+    "Indischer Ozean",
+    "Atlantik"
+   ],
+   "answer": 0
+  },
+  {
+   "type": "text",
+   "q": "In welchem Land liegt der Uluru?",
+   "options": [
+    "Neuseeland",
+    "Australien",
+    "Südafrika"
+   ],
+   "answer": 1
+  },
+  {
+   "type": "text",
+   "q": "Welches Gebirge trennt Europa und Asien?",
+   "options": [
+    "Ural",
+    "Alpen",
+    "Karpaten"
+   ],
+   "answer": 0
+  },
+  {
+   "type": "text",
+   "q": "Auf welcher Insel liegt der Vulkan Ätna?",
+   "options": [
+    "Sardinien",
+    "Sizilien",
+    "Korsika"
+   ],
+   "answer": 1
+  },
+  {
+   "type": "text",
+   "q": "Welcher Fluss fließt durch Bagdad?",
+   "options": [
+    "Euphrat",
+    "Tigris",
+    "Jordan"
+   ],
+   "answer": 1
+  },
+  {
+   "type": "text",
+   "q": "Welcher ist der höchste Berg Nordamerikas?",
+   "options": [
+    "Denali",
+    "Mount Whitney",
+    "Mount Logan"
+   ],
+   "answer": 0
+  },
+  {
+   "type": "text",
+   "q": "Welche Meerenge trennt Asien und Nordamerika?",
+   "options": [
+    "Bosporus",
+    "Magellanstraße",
+    "Beringstraße"
+   ],
+   "answer": 2
+  },
+  {
+   "type": "text",
+   "q": "Welcher Fluss führt das meiste Wasser?",
+   "options": [
+    "Nil",
+    "Amazonas",
+    "Kongo"
+   ],
+   "answer": 1
+  }
+ ]
+}

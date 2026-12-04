@@ -1,0 +1,106 @@
+{
+ "title": "AUTOMARKEN QUIZ",
+ "subtitle": "Nur 1 % schaffen Level 10",
+ "questions": [
+  {
+   "type": "text",
+   "q": "Aus welchem Land kommt Opel?",
+   "options": [
+    "Frankreich",
+    "Deutschland",
+    "Italien"
+   ],
+   "answer": 1
+  },
+  {
+   "type": "text",
+   "q": "Aus welchem Land kommt Mazda?",
+   "options": [
+    "China",
+    "Südkorea",
+    "Japan"
+   ],
+   "answer": 2
+  },
+  {
+   "type": "text",
+   "q": "Aus welchem Land kommt Maserati?",
+   "options": [
+    "Italien",
+    "Spanien",
+    "Frankreich"
+   ],
+   "answer": 0
+  },
+  {
+   "type": "text",
+   "q": "Welche Marke baut den Twingo?",
+   "options": [
+    "Peugeot",
+    "Renault",
+    "Citroën"
+   ],
+   "answer": 1
+  },
+  {
+   "type": "text",
+   "q": "Aus welchem Land kommt Saab?",
+   "options": [
+    "Norwegen",
+    "Finnland",
+    "Schweden"
+   ],
+   "answer": 2
+  },
+  {
+   "type": "text",
+   "q": "Zu welchem Konzern gehört Rolls-Royce Motor Cars?",
+   "options": [
+    "Volkswagen",
+    "BMW",
+    "Mercedes-Benz"
+   ],
+   "answer": 1
+  },
+  {
+   "type": "text",
+   "q": "Welche Marke baut den Passat?",
+   "options": [
+    "Volkswagen",
+    "Opel",
+    "Ford"
+   ],
+   "answer": 0
+  },
+  {
+   "type": "text",
+   "q": "Wo hat Mercedes-Benz seinen Hauptsitz?",
+   "options": [
+    "Stuttgart",
+    "München",
+    "Wolfsburg"
+   ],
+   "answer": 0
+  },
+  {
+   "type": "text",
+   "q": "Aus welchem Land kommt Proton?",
+   "options": [
+    "Indonesien",
+    "Thailand",
+    "Malaysia"
+   ],
+   "answer": 2
+  },
+  {
+   "type": "text",
+   "q": "Aus welchem Land kommt Pagani?",
+   "options": [
+    "Schweden",
+    "Frankreich",
+    "Italien"
+   ],
+   "answer": 2
+  }
+ ]
+}

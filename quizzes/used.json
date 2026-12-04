@@ -865,5 +865,39 @@
    "In welchem Jahr wurde die DDR gegründet? 1949",
    "In welcher Stadt wurde Goethe geboren? Frankfurt am Main"
   ]
+ },
+ {
+  "datum": "2026-12-04",
+  "thema": "Automarken",
+  "datei": "quizzes/2026-12-04_automarken.json",
+  "fragen": [
+   "Aus welchem Land kommt Opel? Deutschland",
+   "Aus welchem Land kommt Mazda? Japan",
+   "Aus welchem Land kommt Maserati? Italien",
+   "Welche Marke baut den Twingo? Renault",
+   "Aus welchem Land kommt Saab? Schweden",
+   "Zu welchem Konzern gehört Rolls-Royce Motor Cars? BMW",
+   "Welche Marke baut den Passat? Volkswagen",
+   "Wo hat Mercedes-Benz seinen Hauptsitz? Stuttgart",
+   "Aus welchem Land kommt Proton? Malaysia",
+   "Aus welchem Land kommt Pagani? Italien"
+  ]
+ },
+ {
+  "datum": "2026-12-04",
+  "thema": "Geografie",
+  "datei": "quizzes/2026-12-04_geografie.json",
+  "fragen": [
+   "Auf welchem Kontinent liegt Indien? Asien",
+   "Welcher Fluss fließt durch Wien? Donau",
+   "Welcher ist der kleinste Ozean? Arktischer Ozean",
+   "In welchem Land liegt der Uluru? Australien",
+   "Welches Gebirge trennt Europa und Asien? Ural",
+   "Auf welcher Insel liegt der Vulkan Ätna? Sizilien",
+   "Welcher Fluss fließt durch Bagdad? Tigris",
+   "Welcher ist der höchste Berg Nordamerikas? Denali",
+   "Welche Meerenge trennt Asien und Nordamerika? Beringstraße",
+   "Welcher Fluss führt das meiste Wasser? Amazonas"
+  ]
  }
 ]
