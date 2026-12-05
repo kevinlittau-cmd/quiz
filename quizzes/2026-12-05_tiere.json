@@ -1,0 +1,12 @@
+{"title": "TIERWISSEN QUIZ", "subtitle": "Nur 1 % schaffen Level 10", "questions": [
+ {"type":"text","q":"Welches dieser Tiere legt Eier?","options":["Hund","Huhn","Katze"],"answer":1},
+ {"type":"text","q":"Wie nennt man eine junge Katze?","options":["Kätzchen","Fohlen","Küken"],"answer":0},
+ {"type":"text","q":"Wie nennt man ein junges Schwein?","options":["Lamm","Kalb","Ferkel"],"answer":2},
+ {"type":"text","q":"Welches dieser Tiere ist ein Vogel?","options":["Robbe","Pinguin","Delfin"],"answer":1},
+ {"type":"text","q":"Wie viele Beine hat ein Hummer?","options":["10","8","6"],"answer":0},
+ {"type":"text","q":"Wie viele Mägen hat eine Kuh?","options":["2","3","4"],"answer":2},
+ {"type":"text","q":"Kreuzung aus Eselhengst und Pferdestute?","options":["Maulesel","Maultier","Zebroid"],"answer":1},
+ {"type":"text","q":"Welche Farbe hat die Zunge einer Giraffe?","options":["Blauschwarz","Rosa","Gelb"],"answer":0},
+ {"type":"text","q":"Welches Tier ist der engste Verwandte der Wale?","options":["Seekuh","Robbe","Flusspferd"],"answer":2},
+ {"type":"text","q":"Welches Tier kann seinen Magen ausstülpen?","options":["Qualle","Seestern","Tintenfisch"],"answer":1}
+]}

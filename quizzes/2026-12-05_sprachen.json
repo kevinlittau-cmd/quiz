@@ -1,0 +1,12 @@
+{"title": "SPRACHEN QUIZ", "subtitle": "Nur 1 % schaffen Level 10", "questions": [
+ {"type":"text","q":"Was heißt Haus auf Englisch?","options":["Horse","House","Mouse"],"answer":1},
+ {"type":"text","q":"Was heißt Katze auf Französisch?","options":["Chat","Chien","Souris"],"answer":0},
+ {"type":"text","q":"Was heißt Freund auf Spanisch?","options":["Hermano","Niño","Amigo"],"answer":2},
+ {"type":"text","q":"Was heißt Buch auf Italienisch?","options":["Lettera","Libro","Penna"],"answer":1},
+ {"type":"text","q":"Was heißt Schule auf Spanisch?","options":["Escuela","Iglesia","Casa"],"answer":0},
+ {"type":"text","q":"Was heißt Nein auf Polnisch?","options":["Ne","Net","Nie"],"answer":2},
+ {"type":"text","q":"Was heißt Haus auf Türkisch?","options":["Su","Ev","Yol"],"answer":1},
+ {"type":"text","q":"Was heißt Auf Wiedersehen auf Japanisch?","options":["Sayōnara","Konnichiwa","Oyasumi"],"answer":0},
+ {"type":"text","q":"Was heißt Wasser auf Finnisch?","options":["Vatten","Víz","Vesi"],"answer":2},
+ {"type":"text","q":"Was heißt Katze auf Türkisch?","options":["Köpek","Kedi","Kuş"],"answer":1}
+]}

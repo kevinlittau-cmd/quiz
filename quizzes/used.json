@@ -899,5 +899,39 @@
    "Welche Meerenge trennt Asien und Nordamerika? Beringstraße",
    "Welcher Fluss führt das meiste Wasser? Amazonas"
   ]
+ },
+ {
+  "datum": "2026-12-05",
+  "thema": "Sprachen",
+  "datei": "quizzes/2026-12-05_sprachen.json",
+  "fragen": [
+   "Was heißt Haus auf Englisch? House",
+   "Was heißt Katze auf Französisch? Chat",
+   "Was heißt Freund auf Spanisch? Amigo",
+   "Was heißt Buch auf Italienisch? Libro",
+   "Was heißt Schule auf Spanisch? Escuela",
+   "Was heißt Nein auf Polnisch? Nie",
+   "Was heißt Haus auf Türkisch? Ev",
+   "Was heißt Auf Wiedersehen auf Japanisch? Sayōnara",
+   "Was heißt Wasser auf Finnisch? Vesi",
+   "Was heißt Katze auf Türkisch? Kedi"
+  ]
+ },
+ {
+  "datum": "2026-12-05",
+  "thema": "Tiere",
+  "datei": "quizzes/2026-12-05_tiere.json",
+  "fragen": [
+   "Welches dieser Tiere legt Eier? Huhn",
+   "Wie nennt man eine junge Katze? Kätzchen",
+   "Wie nennt man ein junges Schwein? Ferkel",
+   "Welches dieser Tiere ist ein Vogel? Pinguin",
+   "Wie viele Beine hat ein Hummer? 10",
+   "Wie viele Mägen hat eine Kuh? 4",
+   "Kreuzung aus Eselhengst und Pferdestute? Maultier",
+   "Welche Farbe hat die Zunge einer Giraffe? Blauschwarz",
+   "Welches Tier ist der engste Verwandte der Wale? Flusspferd",
+   "Welches Tier kann seinen Magen ausstülpen? Seestern"
+  ]
  }
 ]
