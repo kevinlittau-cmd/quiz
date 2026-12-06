@@ -1,0 +1,12 @@
+{"title": "ESSEN UND LÄNDER", "subtitle": "Nur 1 % schaffen Level 10", "questions": [
+ {"type":"text","q":"Aus welchem Land stammt Tiramisu?","options":["Italien","Frankreich","Spanien"],"answer":0},
+ {"type":"text","q":"Aus welchem Land stammt die Sachertorte?","options":["Deutschland","Österreich","Schweiz"],"answer":1},
+ {"type":"text","q":"Aus welchem Land stammen Crêpes?","options":["Belgien","Spanien","Frankreich"],"answer":2},
+ {"type":"text","q":"Aus welchem Land stammt Gazpacho?","options":["Spanien","Italien","Griechenland"],"answer":0},
+ {"type":"text","q":"Aus welchem Land stammt die Suppe Tom Yum?","options":["Vietnam","Thailand","China"],"answer":1},
+ {"type":"text","q":"Aus welchem Land stammt Emmentaler?","options":["Österreich","Niederlande","Schweiz"],"answer":2},
+ {"type":"text","q":"Aus welchem Land stammt Mole Poblano?","options":["Spanien","Mexiko","Peru"],"answer":1},
+ {"type":"text","q":"Aus welchem Land stammt Halloumi?","options":["Zypern","Griechenland","Türkei"],"answer":0},
+ {"type":"text","q":"Aus welchem Land stammt Surströmming?","options":["Norwegen","Finnland","Schweden"],"answer":2},
+ {"type":"text","q":"Aus welchem Land stammt Mämmi?","options":["Finnland","Estland","Island"],"answer":0}
+]}

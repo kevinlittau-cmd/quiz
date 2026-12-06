@@ -1,0 +1,12 @@
+{"title": "ALLGEMEINWISSEN QUIZ", "subtitle": "Nur 1 % schaffen Level 10", "questions": [
+ {"type":"text","q":"Wie viele Gramm hat ein Kilogramm?","options":["100","1000","10000"],"answer":1},
+ {"type":"text","q":"Welche Farbe entsteht aus Rot und Blau?","options":["Lila","Grün","Braun"],"answer":0},
+ {"type":"text","q":"Wie viele Wochen hat ein Jahr?","options":["48","52","56"],"answer":1},
+ {"type":"text","q":"Wer malte „Der Schrei“?","options":["Monet","Dalí","Munch"],"answer":2},
+ {"type":"text","q":"Welche Währung hat Polen?","options":["Forint","Zloty","Krone"],"answer":1},
+ {"type":"text","q":"Welche römische Zahl steht für 50?","options":["L","X","V"],"answer":0},
+ {"type":"text","q":"Wer schrieb „Don Quijote“?","options":["Lope de Vega","Cervantes","Dante"],"answer":1},
+ {"type":"text","q":"Wie viele Kanten hat ein Würfel?","options":["8","6","12"],"answer":2},
+ {"type":"text","q":"Wer komponierte den „Boléro“?","options":["Ravel","Debussy","Satie"],"answer":0},
+ {"type":"text","q":"Wie viele Buchstaben hat das griechische Alphabet?","options":["26","22","24"],"answer":2}
+]}

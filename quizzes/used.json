@@ -933,5 +933,39 @@
    "Welches Tier ist der engste Verwandte der Wale? Flusspferd",
    "Welches Tier kann seinen Magen ausstülpen? Seestern"
   ]
+ },
+ {
+  "datum": "2026-12-06",
+  "thema": "Essen und Länder",
+  "datei": "quizzes/2026-12-06_essen.json",
+  "fragen": [
+   "Aus welchem Land stammt Tiramisu? Italien",
+   "Aus welchem Land stammt die Sachertorte? Österreich",
+   "Aus welchem Land stammen Crêpes? Frankreich",
+   "Aus welchem Land stammt Gazpacho? Spanien",
+   "Aus welchem Land stammt die Suppe Tom Yum? Thailand",
+   "Aus welchem Land stammt Emmentaler? Schweiz",
+   "Aus welchem Land stammt Mole Poblano? Mexiko",
+   "Aus welchem Land stammt Halloumi? Zypern",
+   "Aus welchem Land stammt Surströmming? Schweden",
+   "Aus welchem Land stammt Mämmi? Finnland"
+  ]
+ },
+ {
+  "datum": "2026-12-06",
+  "thema": "Allgemeinwissen",
+  "datei": "quizzes/2026-12-06_allgemeinwissen.json",
+  "fragen": [
+   "Wie viele Gramm hat ein Kilogramm? 1000",
+   "Welche Farbe entsteht aus Rot und Blau? Lila",
+   "Wie viele Wochen hat ein Jahr? 52",
+   "Wer malte „Der Schrei“? Munch",
+   "Welche Währung hat Polen? Zloty",
+   "Welche römische Zahl steht für 50? L",
+   "Wer schrieb „Don Quijote“? Cervantes",
+   "Wie viele Kanten hat ein Würfel? 12",
+   "Wer komponierte den „Boléro“? Ravel",
+   "Wie viele Buchstaben hat das griechische Alphabet? 24"
+  ]
  }
 ]
