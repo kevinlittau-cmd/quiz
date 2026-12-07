@@ -1,0 +1,106 @@
+{
+ "title": "WISSENSCHAFTS QUIZ",
+ "subtitle": "Nur 1 % schaffen Level 10",
+ "questions": [
+  {
+   "type": "text",
+   "q": "Was ist das chemische Zeichen für Wasserstoff?",
+   "options": [
+    "He",
+    "W",
+    "H"
+   ],
+   "answer": 2
+  },
+  {
+   "type": "text",
+   "q": "Welches Organ bildet den Urin?",
+   "options": [
+    "Milz",
+    "Leber",
+    "Niere"
+   ],
+   "answer": 2
+  },
+  {
+   "type": "text",
+   "q": "Welcher ist der kleinste Planet im Sonnensystem?",
+   "options": [
+    "Merkur",
+    "Venus",
+    "Mars"
+   ],
+   "answer": 0
+  },
+  {
+   "type": "text",
+   "q": "In welcher Einheit misst man elektrische Leistung?",
+   "options": [
+    "Volt",
+    "Watt",
+    "Ampere"
+   ],
+   "answer": 1
+  },
+  {
+   "type": "text",
+   "q": "Welches Vitamin bildet der Körper mit Sonnenlicht?",
+   "options": [
+    "Vitamin C",
+    "Vitamin A",
+    "Vitamin D"
+   ],
+   "answer": 2
+  },
+  {
+   "type": "text",
+   "q": "Was ist das chemische Zeichen für Kupfer?",
+   "options": [
+    "Ku",
+    "Cu",
+    "Co"
+   ],
+   "answer": 1
+  },
+  {
+   "type": "text",
+   "q": "Was misst die Richterskala?",
+   "options": [
+    "Windstärke",
+    "Lautstärke",
+    "Erdbeben"
+   ],
+   "answer": 2
+  },
+  {
+   "type": "text",
+   "q": "Welcher Planet rotiert fast auf der Seite liegend?",
+   "options": [
+    "Uranus",
+    "Saturn",
+    "Neptun"
+   ],
+   "answer": 0
+  },
+  {
+   "type": "text",
+   "q": "Welches Element hat das chemische Zeichen Zn?",
+   "options": [
+    "Zirconium",
+    "Zink",
+    "Zinn"
+   ],
+   "answer": 1
+  },
+  {
+   "type": "text",
+   "q": "Einheit der Aktivität einer radioaktiven Quelle?",
+   "options": [
+    "Becquerel",
+    "Gray",
+    "Sievert"
+   ],
+   "answer": 0
+  }
+ ]
+}

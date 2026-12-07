@@ -967,5 +967,39 @@
    "Wer komponierte den „Boléro“? Ravel",
    "Wie viele Buchstaben hat das griechische Alphabet? 24"
   ]
+ },
+ {
+  "datum": "2026-12-07",
+  "thema": "Hauptstädte",
+  "datei": "quizzes/2026-12-07_hauptstaedte.json",
+  "fragen": [
+   "Was ist die Hauptstadt von Deutschland? Berlin",
+   "Was ist die Hauptstadt der Ukraine? Kiew",
+   "Was ist die Hauptstadt von Kuba? Havanna",
+   "Was ist die Hauptstadt von Bulgarien? Sofia",
+   "Was ist die Hauptstadt von Serbien? Belgrad",
+   "Hauptstadt der Vereinigten Arabischen Emirate? Abu Dhabi",
+   "Was ist die Hauptstadt von Ecuador? Quito",
+   "Was ist die Hauptstadt von Albanien? Tirana",
+   "Was ist die Hauptstadt von Laos? Vientiane",
+   "Was ist die Hauptstadt von Turkmenistan? Aschgabat"
+  ]
+ },
+ {
+  "datum": "2026-12-07",
+  "thema": "Wissenschaft",
+  "datei": "quizzes/2026-12-07_wissenschaft.json",
+  "fragen": [
+   "Was ist das chemische Zeichen für Wasserstoff? H",
+   "Welches Organ bildet den Urin? Niere",
+   "Welcher ist der kleinste Planet im Sonnensystem? Merkur",
+   "In welcher Einheit misst man elektrische Leistung? Watt",
+   "Welches Vitamin bildet der Körper mit Sonnenlicht? Vitamin D",
+   "Was ist das chemische Zeichen für Kupfer? Cu",
+   "Was misst die Richterskala? Erdbeben",
+   "Welcher Planet rotiert fast auf der Seite liegend? Uranus",
+   "Welches Element hat das chemische Zeichen Zn? Zink",
+   "Einheit der Aktivität einer radioaktiven Quelle? Becquerel"
+  ]
  }
 ]

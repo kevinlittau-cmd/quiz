@@ -1,0 +1,106 @@
+{
+ "title": "ERRATE DIE HAUPTSTADT",
+ "subtitle": "Nur 1 % schaffen Level 10",
+ "questions": [
+  {
+   "type": "text",
+   "q": "Was ist die Hauptstadt von Deutschland?",
+   "options": [
+    "Bonn",
+    "Berlin",
+    "München"
+   ],
+   "answer": 1
+  },
+  {
+   "type": "text",
+   "q": "Was ist die Hauptstadt der Ukraine?",
+   "options": [
+    "Charkiw",
+    "Lwiw",
+    "Kiew"
+   ],
+   "answer": 2
+  },
+  {
+   "type": "text",
+   "q": "Was ist die Hauptstadt von Kuba?",
+   "options": [
+    "Santiago de Cuba",
+    "Varadero",
+    "Havanna"
+   ],
+   "answer": 2
+  },
+  {
+   "type": "text",
+   "q": "Was ist die Hauptstadt von Bulgarien?",
+   "options": [
+    "Sofia",
+    "Warna",
+    "Plowdiw"
+   ],
+   "answer": 0
+  },
+  {
+   "type": "text",
+   "q": "Was ist die Hauptstadt von Serbien?",
+   "options": [
+    "Novi Sad",
+    "Niš",
+    "Belgrad"
+   ],
+   "answer": 2
+  },
+  {
+   "type": "text",
+   "q": "Hauptstadt der Vereinigten Arabischen Emirate?",
+   "options": [
+    "Dubai",
+    "Schardscha",
+    "Abu Dhabi"
+   ],
+   "answer": 2
+  },
+  {
+   "type": "text",
+   "q": "Was ist die Hauptstadt von Ecuador?",
+   "options": [
+    "Cuenca",
+    "Guayaquil",
+    "Quito"
+   ],
+   "answer": 2
+  },
+  {
+   "type": "text",
+   "q": "Was ist die Hauptstadt von Albanien?",
+   "options": [
+    "Durrës",
+    "Shkodra",
+    "Tirana"
+   ],
+   "answer": 2
+  },
+  {
+   "type": "text",
+   "q": "Was ist die Hauptstadt von Laos?",
+   "options": [
+    "Luang Prabang",
+    "Vientiane",
+    "Pakse"
+   ],
+   "answer": 1
+  },
+  {
+   "type": "text",
+   "q": "Was ist die Hauptstadt von Turkmenistan?",
+   "options": [
+    "Aschgabat",
+    "Türkmenbaşy",
+    "Mary"
+   ],
+   "answer": 0
+  }
+ ]
+}
