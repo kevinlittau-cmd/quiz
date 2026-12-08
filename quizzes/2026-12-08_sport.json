@@ -1,0 +1,106 @@
+{
+ "title": "SPORT REGELN QUIZ",
+ "subtitle": "Nur 1 % schaffen Level 10",
+ "questions": [
+  {
+   "type": "text",
+   "q": "Welche Karte gibt es im Fußball für eine Verwarnung?",
+   "options": [
+    "Rot",
+    "Gelb",
+    "Blau"
+   ],
+   "answer": 1
+  },
+  {
+   "type": "text",
+   "q": "Wie viele Spieler stehen im Tennis Doppel insgesamt auf dem Platz?",
+   "options": [
+    "4",
+    "2",
+    "6"
+   ],
+   "answer": 0
+  },
+  {
+   "type": "text",
+   "q": "Wie oft darf ein Volleyballteam den Ball maximal berühren?",
+   "options": [
+    "2",
+    "4",
+    "3"
+   ],
+   "answer": 2
+  },
+  {
+   "type": "text",
+   "q": "Wie viele Gewinnsätze braucht ein Herr im Grand Slam Einzel?",
+   "options": [
+    "3",
+    "2",
+    "4"
+   ],
+   "answer": 0
+  },
+  {
+   "type": "text",
+   "q": "Wie viele Spieler pro Team stehen beim Futsal auf dem Feld?",
+   "options": [
+    "6",
+    "5",
+    "7"
+   ],
+   "answer": 1
+  },
+  {
+   "type": "text",
+   "q": "Wie viele Spieler hat ein Curling Team?",
+   "options": [
+    "3",
+    "5",
+    "4"
+   ],
+   "answer": 2
+  },
+  {
+   "type": "text",
+   "q": "8 Ball Billard: Wie viele Kugeln inklusive der weißen?",
+   "options": [
+    "15",
+    "16",
+    "17"
+   ],
+   "answer": 1
+  },
+  {
+   "type": "text",
+   "q": "Wie viele Punkte zählt ein Versuch im Rugby Union?",
+   "options": [
+    "5",
+    "3",
+    "4"
+   ],
+   "answer": 0
+  },
+  {
+   "type": "text",
+   "q": "Snooker: Wie viele Punkte zählt die schwarze Kugel?",
+   "options": [
+    "5",
+    "6",
+    "7"
+   ],
+   "answer": 2
+  },
+  {
+   "type": "text",
+   "q": "Golf: Wie heißen 3 Schläge unter Par?",
+   "options": [
+    "Condor",
+    "Albatros",
+    "Birdie"
+   ],
+   "answer": 1
+  }
+ ]
+}

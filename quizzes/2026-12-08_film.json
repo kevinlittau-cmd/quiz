@@ -1,0 +1,106 @@
+{
+ "title": "FILM QUIZ",
+ "subtitle": "Nur 1 % schaffen Level 10",
+ "questions": [
+  {
+   "type": "text",
+   "q": "Welche Schwester hat in „Die Eiskönigin“ Eiskräfte?",
+   "options": [
+    "Anna",
+    "Elsa",
+    "Ariel"
+   ],
+   "answer": 1
+  },
+  {
+   "type": "text",
+   "q": "Wie heißt Harry Potters bester Freund mit roten Haaren?",
+   "options": [
+    "Ron",
+    "Neville",
+    "Draco"
+   ],
+   "answer": 0
+  },
+  {
+   "type": "text",
+   "q": "Was ist Stitch aus „Lilo & Stitch“?",
+   "options": [
+    "Ein Koala",
+    "Ein Hund",
+    "Ein Außerirdischer"
+   ],
+   "answer": 2
+  },
+  {
+   "type": "text",
+   "q": "Wer spielt Captain Jack Sparrow?",
+   "options": [
+    "Orlando Bloom",
+    "Johnny Depp",
+    "Brad Pitt"
+   ],
+   "answer": 1
+  },
+  {
+   "type": "text",
+   "q": "Was für ein Fisch ist Dorie in „Findet Nemo“?",
+   "options": [
+    "Doktorfisch",
+    "Clownfisch",
+    "Kugelfisch"
+   ],
+   "answer": 0
+  },
+  {
+   "type": "text",
+   "q": "Welche Startnummer hat Lightning McQueen?",
+   "options": [
+    "59",
+    "88",
+    "95"
+   ],
+   "answer": 2
+  },
+  {
+   "type": "text",
+   "q": "In welcher Stadt findet Marlin seinen Sohn Nemo?",
+   "options": [
+    "Perth",
+    "Sydney",
+    "Auckland"
+   ],
+   "answer": 1
+  },
+  {
+   "type": "text",
+   "q": "Wie heißt die Roboterdame in „WALL·E“?",
+   "options": [
+    "EVE",
+    "AVA",
+    "IVY"
+   ],
+   "answer": 0
+  },
+  {
+   "type": "text",
+   "q": "Wer komponierte die Musik zu „Star Wars“?",
+   "options": [
+    "Hans Zimmer",
+    "Danny Elfman",
+    "John Williams"
+   ],
+   "answer": 2
+  },
+  {
+   "type": "text",
+   "q": "Welcher Film gewann den ersten Oscar für den besten Animationsfilm?",
+   "options": [
+    "Toy Story",
+    "Shrek",
+    "Findet Nemo"
+   ],
+   "answer": 1
+  }
+ ]
+}

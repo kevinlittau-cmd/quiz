@@ -1001,5 +1001,39 @@
    "Welches Element hat das chemische Zeichen Zn? Zink",
    "Einheit der Aktivität einer radioaktiven Quelle? Becquerel"
   ]
+ },
+ {
+  "datum": "2026-12-08",
+  "thema": "Sport Regeln",
+  "datei": "quizzes/2026-12-08_sport.json",
+  "fragen": [
+   "Welche Karte gibt es im Fußball für eine Verwarnung? Gelb",
+   "Wie viele Spieler stehen im Tennis Doppel insgesamt auf dem Platz? 4",
+   "Wie oft darf ein Volleyballteam den Ball maximal berühren? 3",
+   "Wie viele Gewinnsätze braucht ein Herr im Grand Slam Einzel? 3",
+   "Wie viele Spieler pro Team stehen beim Futsal auf dem Feld? 5",
+   "Wie viele Spieler hat ein Curling Team? 4",
+   "8 Ball Billard: Wie viele Kugeln inklusive der weißen? 16",
+   "Wie viele Punkte zählt ein Versuch im Rugby Union? 5",
+   "Snooker: Wie viele Punkte zählt die schwarze Kugel? 7",
+   "Golf: Wie heißen 3 Schläge unter Par? Albatros"
+  ]
+ },
+ {
+  "datum": "2026-12-08",
+  "thema": "Film",
+  "datei": "quizzes/2026-12-08_film.json",
+  "fragen": [
+   "Welche Schwester hat in „Die Eiskönigin“ Eiskräfte? Elsa",
+   "Wie heißt Harry Potters bester Freund mit roten Haaren? Ron",
+   "Was ist Stitch aus „Lilo & Stitch“? Ein Außerirdischer",
+   "Wer spielt Captain Jack Sparrow? Johnny Depp",
+   "Was für ein Fisch ist Dorie in „Findet Nemo“? Doktorfisch",
+   "Welche Startnummer hat Lightning McQueen? 95",
+   "In welcher Stadt findet Marlin seinen Sohn Nemo? Sydney",
+   "Wie heißt die Roboterdame in „WALL·E“? EVE",
+   "Wer komponierte die Musik zu „Star Wars“? John Williams",
+   "Welcher Film gewann den ersten Oscar für den besten Animationsfilm? Shrek"
+  ]
  }
 ]
