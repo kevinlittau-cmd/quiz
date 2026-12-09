@@ -1,0 +1,12 @@
+{"title": "DEUTSCHLAND QUIZ", "subtitle": "Nur 1 % schaffen Level 10", "questions": [
+{"type":"text","q":"Mit welcher Währung bezahlt man in Deutschland?","options":["Mark","Euro","Franken"],"answer":1},
+{"type":"text","q":"Welches dieser Bundesländer ist ein Stadtstaat?","options":["Hamburg","Hessen","Saarland"],"answer":0},
+{"type":"text","q":"Welcher Fluss fließt durch Berlin?","options":["Main","Elbe","Spree"],"answer":2},
+{"type":"text","q":"In welchem Bundesland liegt Nürnberg?","options":["Hessen","Bayern","Thüringen"],"answer":1},
+{"type":"text","q":"Was ist die Hauptstadt von Baden-Württemberg?","options":["Karlsruhe","Mannheim","Stuttgart"],"answer":2},
+{"type":"text","q":"In welcher Stadt steht das Holstentor?","options":["Lübeck","Kiel","Rostock"],"answer":0},
+{"type":"text","q":"Was ist die Hauptstadt des Saarlands?","options":["Saarlouis","Saarbrücken","Neunkirchen"],"answer":1},
+{"type":"text","q":"Welcher Fluss bildet einen Teil der Grenze zu Polen?","options":["Oder","Weser","Elbe"],"answer":0},
+{"type":"text","q":"Welches Gebirge liegt an der Grenze zu Tschechien?","options":["Harz","Eifel","Erzgebirge"],"answer":2},
+{"type":"text","q":"In welcher Stadt wurde Martin Luther geboren?","options":["Wittenberg","Eisleben","Erfurt"],"answer":1}
+]}

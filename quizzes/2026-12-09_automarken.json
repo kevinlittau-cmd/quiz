@@ -1,0 +1,12 @@
+{"title": "AUTOMARKEN QUIZ", "subtitle": "Nur 1 % schaffen Level 10", "questions": [
+{"type":"text","q":"Aus welchem Land kommt Volkswagen?","options":["Japan","Deutschland","USA"],"answer":1},
+{"type":"text","q":"Welche Marke baut den Mustang?","options":["Ford","Chevrolet","Dodge"],"answer":0},
+{"type":"text","q":"Aus welchem Land kommt Subaru?","options":["Südkorea","China","Japan"],"answer":2},
+{"type":"text","q":"Welche Marke baut den Panda?","options":["Seat","Fiat","Lancia"],"answer":1},
+{"type":"text","q":"Aus welchem Land kommt Chevrolet?","options":["USA","Kanada","Frankreich"],"answer":0},
+{"type":"text","q":"Welche Marke baut den Octavia?","options":["Seat","Kia","Škoda"],"answer":2},
+{"type":"text","q":"Zu welchem Konzern gehört Škoda?","options":["Volkswagen","Renault","Stellantis"],"answer":0},
+{"type":"text","q":"Zu welchem Konzern gehört Dacia?","options":["Stellantis","Renault","Volkswagen"],"answer":1},
+{"type":"text","q":"Zu welchem Konzern gehört Opel heute?","options":["General Motors","Ford","Stellantis"],"answer":2},
+{"type":"text","q":"Aus welchem Land kommt Rimac?","options":["Slowenien","Kroatien","Serbien"],"answer":1}
+]}

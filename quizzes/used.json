@@ -1035,5 +1035,39 @@
    "Wer komponierte die Musik zu „Star Wars“? John Williams",
    "Welcher Film gewann den ersten Oscar für den besten Animationsfilm? Shrek"
   ]
+ },
+ {
+  "datum": "2026-12-09",
+  "thema": "Deutschland",
+  "datei": "2026-12-09_deutschland.json",
+  "fragen": [
+   "Mit welcher Währung bezahlt man in Deutschland? Euro",
+   "Welches dieser Bundesländer ist ein Stadtstaat? Hamburg",
+   "Welcher Fluss fließt durch Berlin? Spree",
+   "In welchem Bundesland liegt Nürnberg? Bayern",
+   "Was ist die Hauptstadt von Baden-Württemberg? Stuttgart",
+   "In welcher Stadt steht das Holstentor? Lübeck",
+   "Was ist die Hauptstadt des Saarlands? Saarbrücken",
+   "Welcher Fluss bildet einen Teil der Grenze zu Polen? Oder",
+   "Welches Gebirge liegt an der Grenze zu Tschechien? Erzgebirge",
+   "In welcher Stadt wurde Martin Luther geboren? Eisleben"
+  ]
+ },
+ {
+  "datum": "2026-12-09",
+  "thema": "Automarken",
+  "datei": "2026-12-09_automarken.json",
+  "fragen": [
+   "Aus welchem Land kommt Volkswagen? Deutschland",
+   "Welche Marke baut den Mustang? Ford",
+   "Aus welchem Land kommt Subaru? Japan",
+   "Welche Marke baut den Panda? Fiat",
+   "Aus welchem Land kommt Chevrolet? USA",
+   "Welche Marke baut den Octavia? Škoda",
+   "Zu welchem Konzern gehört Škoda? Volkswagen",
+   "Zu welchem Konzern gehört Dacia? Renault",
+   "Zu welchem Konzern gehört Opel heute? Stellantis",
+   "Aus welchem Land kommt Rimac? Kroatien"
+  ]
  }
 ]
