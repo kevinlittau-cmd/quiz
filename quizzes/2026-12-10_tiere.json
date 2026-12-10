@@ -1,0 +1,12 @@
+{"title": "TIERE QUIZ", "subtitle": "Nur 1 % schaffen Level 10", "questions": [
+{"type":"text","q":"Wie nennt man ein junges Huhn?","options":["Fohlen","Küken","Welpe"],"answer":1},
+{"type":"text","q":"Welches Tier hat schwarz-weiße Streifen?","options":["Zebra","Gepard","Esel"],"answer":0},
+{"type":"text","q":"Welcher Vogel gilt als Symbol des Friedens?","options":["Adler","Rabe","Taube"],"answer":2},
+{"type":"text","q":"Was ist ein Hai?","options":["Ein Säugetier","Ein Fisch","Ein Reptil"],"answer":1},
+{"type":"text","q":"Wie nennt man eine Gruppe von Wölfen?","options":["Rudel","Herde","Schwarm"],"answer":0},
+{"type":"text","q":"Welches Tier kann seinen Schwanz abwerfen?","options":["Schlange","Frosch","Eidechse"],"answer":2},
+{"type":"text","q":"Wie heißt das männliche Reh?","options":["Hirsch","Bock","Keiler"],"answer":1},
+{"type":"text","q":"Wie viele Kammern hat ein Vogelherz?","options":["4","2","3"],"answer":0},
+{"type":"text","q":"Welches Tier hat Fingerabdrücke wie der Mensch?","options":["Panda","Faultier","Koala"],"answer":2},
+{"type":"text","q":"Was ist das lange Horn des Narwals eigentlich?","options":["Ein Knochen","Ein Zahn","Ein Horn"],"answer":1}
+]}

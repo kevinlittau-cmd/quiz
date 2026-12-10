@@ -1,0 +1,12 @@
+{"title": "GEOGRAFIE QUIZ", "subtitle": "Nur 1 % schaffen Level 10", "questions": [
+{"type":"text","q":"Auf welchem Kontinent liegt Japan?","options":["Asien","Europa","Ozeanien"],"answer":0},
+{"type":"text","q":"Welches Land grenzt im Norden an Deutschland?","options":["Schweden","Dänemark","Norwegen"],"answer":1},
+{"type":"text","q":"Welche Stadt liegt an der Moldau?","options":["Wien","Budapest","Prag"],"answer":2},
+{"type":"text","q":"In welchem Land steht der Tafelberg?","options":["Südafrika","Kenia","Marokko"],"answer":0},
+{"type":"text","q":"Welches Meer liegt zwischen Schweden und Finnland?","options":["Nordsee","Ostsee","Barentssee"],"answer":1},
+{"type":"text","q":"Welcher Fluss fließt durch Warschau?","options":["Oder","Memel","Weichsel"],"answer":2},
+{"type":"text","q":"In welchem Land liegt die Atacama Wüste?","options":["Chile","Mexiko","Ägypten"],"answer":0},
+{"type":"text","q":"Welcher See liegt zwischen Peru und Bolivien?","options":["Maracaibosee","Titicacasee","Nicaraguasee"],"answer":1},
+{"type":"text","q":"Welcher Fluss fließt durch die meisten Länder?","options":["Rhein","Wolga","Donau"],"answer":2},
+{"type":"text","q":"Welches Land hat die meisten Zeitzonen?","options":["Russland","USA","Frankreich"],"answer":2}
+]}

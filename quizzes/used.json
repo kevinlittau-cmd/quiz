@@ -1069,5 +1069,39 @@
    "Zu welchem Konzern gehört Opel heute? Stellantis",
    "Aus welchem Land kommt Rimac? Kroatien"
   ]
+ },
+ {
+  "datum": "2026-12-10",
+  "thema": "Tiere",
+  "datei": "quizzes/2026-12-10_tiere.json",
+  "fragen": [
+   "Wie nennt man ein junges Huhn? Küken",
+   "Welches Tier hat schwarz-weiße Streifen? Zebra",
+   "Welcher Vogel gilt als Symbol des Friedens? Taube",
+   "Was ist ein Hai? Ein Fisch",
+   "Wie nennt man eine Gruppe von Wölfen? Rudel",
+   "Welches Tier kann seinen Schwanz abwerfen? Eidechse",
+   "Wie heißt das männliche Reh? Bock",
+   "Wie viele Kammern hat ein Vogelherz? 4",
+   "Welches Tier hat Fingerabdrücke wie der Mensch? Koala",
+   "Was ist das lange Horn des Narwals eigentlich? Ein Zahn"
+  ]
+ },
+ {
+  "datum": "2026-12-10",
+  "thema": "Geografie",
+  "datei": "quizzes/2026-12-10_geografie.json",
+  "fragen": [
+   "Auf welchem Kontinent liegt Japan? Asien",
+   "Welches Land grenzt im Norden an Deutschland? Dänemark",
+   "Welche Stadt liegt an der Moldau? Prag",
+   "In welchem Land steht der Tafelberg? Südafrika",
+   "Welches Meer liegt zwischen Schweden und Finnland? Ostsee",
+   "Welcher Fluss fließt durch Warschau? Weichsel",
+   "In welchem Land liegt die Atacama Wüste? Chile",
+   "Welcher See liegt zwischen Peru und Bolivien? Titicacasee",
+   "Welcher Fluss fließt durch die meisten Länder? Donau",
+   "Welches Land hat die meisten Zeitzonen? Frankreich"
+  ]
  }
 ]
