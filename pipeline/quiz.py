@@ -18,7 +18,7 @@ def F(s):
 
 BG1, BG2 = (14, 18, 40), (44, 20, 70)
 GOLD, WHITE, GREEN, RED, BOX = (255, 200, 60), (245, 245, 250), (40, 200, 110), (220, 60, 70), (36, 40, 70)
-Q_IN, COUNT, REVEAL, FINAL_HOLD = 0.5, 3.0, 1.4, 3.5
+Q_IN, COUNT, REVEAL, FINAL_HOLD = 0.5, 8.0, 1.4, 3.5  # 8 s Stoppuhr (Kevin, 2026-12-11)
 QLEN = Q_IN + COUNT + REVEAL
 
 cfg = json.load(open(sys.argv[1]))
@@ -145,6 +145,7 @@ def add(at, snd, vol=1.0):
 tick, ok, whoosh, finale, music = (load(f) for f in ["stoppuhr.mp3", "richtig.mp3", "whoosh.mp3", "finale.mp3", cfg.get("music", "musik.mp3")])
 def norm(x): return x / max(1e-9, np.abs(x).max())
 tick, ok, whoosh, finale = map(norm, (tick, ok, whoosh, finale))
+tick = np.concatenate([tick] * int(np.ceil(COUNT * SR / len(tick))))[:int(COUNT * SR)]  # loop stopwatch over the whole countdown
 mus = np.tile(music, int(np.ceil(N / len(music))) + 1)[:N]
 mus = norm(mus) * 0.22
 fade = int(0.8 * SR); mus[-fade:] *= np.linspace(1, 0, fade)
@@ -156,7 +157,7 @@ for qi in range(NQ):
     last = qi == NQ - 1
     add(s, whoosh, 0.25)
     if last: add(s, finale, 0.4)
-    add(s + Q_IN, tick, 0.4)  # 3 s stopwatch, plays once over the countdown
+    add(s + Q_IN, tick, 0.4)  # stopwatch loops over the countdown
     if not last:
         add(s + Q_IN + COUNT, ok, 0.22)
 mix = np.clip(mix / max(1e-9, np.abs(mix).max()) * 0.9, -1, 1)

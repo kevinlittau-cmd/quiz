@@ -13,7 +13,7 @@ In Texten für Kevin und in Captions keine Gedankenstriche.
 - Antworten MÜSSEN faktisch stimmen und eindeutig sein. Im Zweifel Frage weglassen. Keine Fragen, deren Antwort sich oft ändert (Rekorde, aktuelle Amtsinhaber, Preise).
 
 ## Format (von Kevin abgenommen, nicht ändern)
-- pipeline/quiz.py rendert 1080x1920: 10 Level, steigende Schwierigkeit, 3 Antworten (A/B/C), 3 s Stoppuhr,
+- pipeline/quiz.py rendert 1080x1920: 10 Level, steigende Schwierigkeit, 3 Antworten (A/B/C), 8 s Stoppuhr (seit 11.12. auf Kevins Wunsch, vorher 3 s),
   Auflösung mit Richtig Sound, nach Level 5 Pause mit "Folge mir für mehr solcher Quiz" plus Glocke (nur Text, KEIN Pfeil, Kevin will keinen).
   Level 10 = Finale ohne Auflösung, Ende "Schreib die Antwort in die Kommentare".
 - Layout: Inhalte mittig (Kevin will das so), Überschrift tiefer (Titel y 250) wegen TikTok Suchleiste, unten nichts unter y 1560 (Caption). Nicht wieder nach rechts/links versetzen.
