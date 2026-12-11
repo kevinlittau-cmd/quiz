@@ -1,0 +1,12 @@
+{"title": "SPRACHEN QUIZ", "subtitle": "Nur 1 % schaffen Level 10", "questions": [
+{"type":"text","q":"Was heißt Hallo auf Englisch?","options":["Hola","Hello","Salut"],"answer":1},
+{"type":"text","q":"Was heißt Guten Tag auf Französisch?","options":["Bonjour","Buenos días","Buongiorno"],"answer":0},
+{"type":"text","q":"Was heißt Hund auf Französisch?","options":["Chat","Cheval","Chien"],"answer":2},
+{"type":"text","q":"Was heißt Wasser auf Italienisch?","options":["Agua","Acqua","Eau"],"answer":1},
+{"type":"text","q":"Was heißt Haus auf Spanisch?","options":["Casa","Maison","Huis"],"answer":0},
+{"type":"text","q":"Was heißt Brot auf Französisch?","options":["Pane","Pan","Pain"],"answer":2},
+{"type":"text","q":"Was heißt Hund auf Niederländisch?","options":["Koe","Hond","Paard"],"answer":1},
+{"type":"text","q":"Was heißt Ja auf Japanisch?","options":["Hai","Iie","Da"],"answer":0},
+{"type":"text","q":"Was heißt Wasser auf Schwedisch?","options":["Vesi","Víz","Vatten"],"answer":2},
+{"type":"text","q":"Was heißt Brot auf Polnisch?","options":["Kruh","Chleb","Hleb"],"answer":1}
+]}

@@ -1103,5 +1103,39 @@
    "Welcher Fluss fließt durch die meisten Länder? Donau",
    "Welches Land hat die meisten Zeitzonen? Frankreich"
   ]
+ },
+ {
+  "datum": "2026-12-11",
+  "thema": "Sprachen",
+  "datei": "quizzes/2026-12-11_sprachen.json",
+  "fragen": [
+   "Was heißt Hallo auf Englisch? Hello",
+   "Was heißt Guten Tag auf Französisch? Bonjour",
+   "Was heißt Hund auf Französisch? Chien",
+   "Was heißt Wasser auf Italienisch? Acqua",
+   "Was heißt Haus auf Spanisch? Casa",
+   "Was heißt Brot auf Französisch? Pain",
+   "Was heißt Hund auf Niederländisch? Hond",
+   "Was heißt Ja auf Japanisch? Hai",
+   "Was heißt Wasser auf Schwedisch? Vatten",
+   "Was heißt Brot auf Polnisch? Chleb"
+  ]
+ },
+ {
+  "datum": "2026-12-11",
+  "thema": "Allgemeinwissen",
+  "datei": "quizzes/2026-12-11_allgemeinwissen.json",
+  "fragen": [
+   "Wie viele Tage hat der Februar im Schaltjahr? 29",
+   "Wie viele Ecken hat ein Würfel? 8",
+   "Welche Farbe entsteht aus Schwarz und Weiß? Grau",
+   "Mit welcher Währung bezahlt man in den USA? Dollar",
+   "Wie viel Grad hat ein voller Kreis? 360",
+   "Wer malte „Das letzte Abendmahl“? Leonardo da Vinci",
+   "Wer schrieb „Die Verwandlung“? Franz Kafka",
+   "Welche römische Zahl steht für 1000? M",
+   "Wer komponierte „Für Elise“? Beethoven",
+   "Wie viele Flächen hat ein Dodekaeder? 12"
+  ]
  }
 ]

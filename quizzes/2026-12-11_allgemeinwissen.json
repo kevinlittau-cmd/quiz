@@ -1,0 +1,12 @@
+{"title": "ALLGEMEINWISSEN", "subtitle": "Nur 1 % schaffen Level 10", "questions": [
+{"type":"text","q":"Wie viele Tage hat der Februar im Schaltjahr?","options":["28","29","30"],"answer":1},
+{"type":"text","q":"Wie viele Ecken hat ein Würfel?","options":["8","6","12"],"answer":0},
+{"type":"text","q":"Welche Farbe entsteht aus Schwarz und Weiß?","options":["Braun","Silber","Grau"],"answer":2},
+{"type":"text","q":"Mit welcher Währung bezahlt man in den USA?","options":["Pfund","Dollar","Euro"],"answer":1},
+{"type":"text","q":"Wie viel Grad hat ein voller Kreis?","options":["360","180","720"],"answer":0},
+{"type":"text","q":"Wer malte „Das letzte Abendmahl“?","options":["Michelangelo","Raffael","Leonardo da Vinci"],"answer":2},
+{"type":"text","q":"Wer schrieb „Die Verwandlung“?","options":["Thomas Mann","Franz Kafka","Hermann Hesse"],"answer":1},
+{"type":"text","q":"Welche römische Zahl steht für 1000?","options":["M","D","C"],"answer":0},
+{"type":"text","q":"Wer komponierte „Für Elise“?","options":["Mozart","Chopin","Beethoven"],"answer":2},
+{"type":"text","q":"Wie viele Flächen hat ein Dodekaeder?","options":["20","12","10"],"answer":1}
+]}
