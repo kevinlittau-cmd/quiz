@@ -1,0 +1,106 @@
+{
+ "title": "ESSEN UND LÄNDER",
+ "subtitle": "Nur 1 % schaffen Level 10",
+ "questions": [
+  {
+   "type": "text",
+   "q": "Woher kommt die Schwarzwälder Kirschtorte?",
+   "options": [
+    "Österreich",
+    "Deutschland",
+    "Schweiz"
+   ],
+   "answer": 1
+  },
+  {
+   "type": "text",
+   "q": "Aus welchem Land stammt der Camembert?",
+   "options": [
+    "Frankreich",
+    "Belgien",
+    "Schweiz"
+   ],
+   "answer": 0
+  },
+  {
+   "type": "text",
+   "q": "Aus welchem Land stammt das Pesto?",
+   "options": [
+    "Spanien",
+    "Griechenland",
+    "Italien"
+   ],
+   "answer": 2
+  },
+  {
+   "type": "text",
+   "q": "Aus welchem Land stammt Yorkshire Pudding?",
+   "options": [
+    "Irland",
+    "Großbritannien",
+    "USA"
+   ],
+   "answer": 1
+  },
+  {
+   "type": "text",
+   "q": "Aus welchem Land stammt Butter Chicken?",
+   "options": [
+    "Indien",
+    "Thailand",
+    "Indonesien"
+   ],
+   "answer": 0
+  },
+  {
+   "type": "text",
+   "q": "Aus welchem Land stammt Banh Mi?",
+   "options": [
+    "Thailand",
+    "Vietnam",
+    "Kambodscha"
+   ],
+   "answer": 1
+  },
+  {
+   "type": "text",
+   "q": "Aus welchem Land stammt Okonomiyaki?",
+   "options": [
+    "China",
+    "Korea",
+    "Japan"
+   ],
+   "answer": 2
+  },
+  {
+   "type": "text",
+   "q": "Aus welchem Land stammen Poffertjes?",
+   "options": [
+    "Niederlande",
+    "Belgien",
+    "Dänemark"
+   ],
+   "answer": 0
+  },
+  {
+   "type": "text",
+   "q": "Aus welchem Land stammt Chili con Carne?",
+   "options": [
+    "Mexiko",
+    "USA",
+    "Spanien"
+   ],
+   "answer": 1
+  },
+  {
+   "type": "text",
+   "q": "Aus welchem Land stammt der Caesar Salad?",
+   "options": [
+    "USA",
+    "Italien",
+    "Mexiko"
+   ],
+   "answer": 2
+  }
+ ]
+}

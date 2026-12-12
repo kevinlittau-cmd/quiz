@@ -1137,5 +1137,39 @@
    "Wer komponierte „Für Elise“? Beethoven",
    "Wie viele Flächen hat ein Dodekaeder? 12"
   ]
+ },
+ {
+  "datum": "2026-12-12",
+  "thema": "Hauptstädte",
+  "datei": "quizzes/2026-12-12_hauptstaedte.json",
+  "fragen": [
+   "Was ist die Hauptstadt von den Niederlanden? Amsterdam",
+   "Was ist die Hauptstadt des Iran? Teheran",
+   "Was ist die Hauptstadt des Irak? Bagdad",
+   "Was ist die Hauptstadt von den Philippinen? Manila",
+   "Was ist die Hauptstadt von Venezuela? Caracas",
+   "Was ist die Hauptstadt von Äthiopien? Addis Abeba",
+   "Was ist die Hauptstadt von Georgien? Tiflis",
+   "Was ist die Hauptstadt von Uruguay? Montevideo",
+   "Was ist die Hauptstadt von Usbekistan? Taschkent",
+   "Was ist die Hauptstadt von Burkina Faso? Ouagadougou"
+  ]
+ },
+ {
+  "datum": "2026-12-12",
+  "thema": "Essen und Länder",
+  "datei": "quizzes/2026-12-12_essen.json",
+  "fragen": [
+   "Woher kommt die Schwarzwälder Kirschtorte? Deutschland",
+   "Aus welchem Land stammt der Camembert? Frankreich",
+   "Aus welchem Land stammt das Pesto? Italien",
+   "Aus welchem Land stammt Yorkshire Pudding? Großbritannien",
+   "Aus welchem Land stammt Butter Chicken? Indien",
+   "Aus welchem Land stammt Banh Mi? Vietnam",
+   "Aus welchem Land stammt Okonomiyaki? Japan",
+   "Aus welchem Land stammen Poffertjes? Niederlande",
+   "Aus welchem Land stammt Chili con Carne? USA",
+   "Aus welchem Land stammt der Caesar Salad? Mexiko"
+  ]
  }
 ]

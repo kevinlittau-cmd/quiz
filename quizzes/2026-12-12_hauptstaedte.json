@@ -1,0 +1,106 @@
+{
+ "title": "HAUPTSTÄDTE QUIZ",
+ "subtitle": "Nur 1 % schaffen Level 10",
+ "questions": [
+  {
+   "type": "text",
+   "q": "Was ist die Hauptstadt von den Niederlanden?",
+   "options": [
+    "Rotterdam",
+    "Amsterdam",
+    "Utrecht"
+   ],
+   "answer": 1
+  },
+  {
+   "type": "text",
+   "q": "Was ist die Hauptstadt des Iran?",
+   "options": [
+    "Teheran",
+    "Isfahan",
+    "Schiras"
+   ],
+   "answer": 0
+  },
+  {
+   "type": "text",
+   "q": "Was ist die Hauptstadt des Irak?",
+   "options": [
+    "Basra",
+    "Mossul",
+    "Bagdad"
+   ],
+   "answer": 2
+  },
+  {
+   "type": "text",
+   "q": "Was ist die Hauptstadt von den Philippinen?",
+   "options": [
+    "Cebu",
+    "Manila",
+    "Davao"
+   ],
+   "answer": 1
+  },
+  {
+   "type": "text",
+   "q": "Was ist die Hauptstadt von Venezuela?",
+   "options": [
+    "Caracas",
+    "Maracaibo",
+    "Valencia"
+   ],
+   "answer": 0
+  },
+  {
+   "type": "text",
+   "q": "Was ist die Hauptstadt von Äthiopien?",
+   "options": [
+    "Asmara",
+    "Dschibuti",
+    "Addis Abeba"
+   ],
+   "answer": 2
+  },
+  {
+   "type": "text",
+   "q": "Was ist die Hauptstadt von Georgien?",
+   "options": [
+    "Batumi",
+    "Tiflis",
+    "Kutaissi"
+   ],
+   "answer": 1
+  },
+  {
+   "type": "text",
+   "q": "Was ist die Hauptstadt von Uruguay?",
+   "options": [
+    "Montevideo",
+    "Asunción",
+    "Punta del Este"
+   ],
+   "answer": 0
+  },
+  {
+   "type": "text",
+   "q": "Was ist die Hauptstadt von Usbekistan?",
+   "options": [
+    "Samarkand",
+    "Buchara",
+    "Taschkent"
+   ],
+   "answer": 2
+  },
+  {
+   "type": "text",
+   "q": "Was ist die Hauptstadt von Burkina Faso?",
+   "options": [
+    "Bamako",
+    "Ouagadougou",
+    "Niamey"
+   ],
+   "answer": 1
+  }
+ ]
+}
