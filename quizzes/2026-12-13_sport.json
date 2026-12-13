@@ -1,0 +1,107 @@
+{
+ "title": "SPORT REGELN QUIZ",
+ "subtitle": "Nur 1 % schaffen Level 10",
+ "music": "musik.mp3",
+ "questions": [
+  {
+   "type": "text",
+   "q": "Wie viele Spieler stehen im Tennis Einzel auf dem Platz?",
+   "options": [
+    "1",
+    "4",
+    "2"
+   ],
+   "answer": 2
+  },
+  {
+   "type": "text",
+   "q": "Wie lange dauert eine Halbzeit im Fußball?",
+   "options": [
+    "45 Minuten",
+    "40 Minuten",
+    "30 Minuten"
+   ],
+   "answer": 0
+  },
+  {
+   "type": "text",
+   "q": "Tennis: Wie viele Punkte zählt der erste gewonnene Ballwechsel?",
+   "options": [
+    "10",
+    "15",
+    "1"
+   ],
+   "answer": 1
+  },
+  {
+   "type": "text",
+   "q": "Basketball: Wie viele Punkte zählt ein Korbleger?",
+   "options": [
+    "2",
+    "1",
+    "3"
+   ],
+   "answer": 0
+  },
+  {
+   "type": "text",
+   "q": "Wie lang ist ein olympisches Schwimmbecken?",
+   "options": [
+    "25 m",
+    "100 m",
+    "50 m"
+   ],
+   "answer": 2
+  },
+  {
+   "type": "text",
+   "q": "Golf: Wie heißt ein Schlag über Par?",
+   "options": [
+    "Birdie",
+    "Bogey",
+    "Eagle"
+   ],
+   "answer": 1
+  },
+  {
+   "type": "text",
+   "q": "Basketball: Wie viele Sekunden hat ein Angriff bis zum Wurf?",
+   "options": [
+    "24",
+    "30",
+    "35"
+   ],
+   "answer": 0
+  },
+  {
+   "type": "text",
+   "q": "Wie viele Hürden hat der 110 m Hürdenlauf?",
+   "options": [
+    "8",
+    "12",
+    "10"
+   ],
+   "answer": 2
+  },
+  {
+   "type": "text",
+   "q": "Bowling: Wie viele Punkte hat ein perfektes Spiel?",
+   "options": [
+    "200",
+    "300",
+    "400"
+   ],
+   "answer": 1
+  },
+  {
+   "type": "text",
+   "q": "Snooker: Wie hoch ist das Maximum Break?",
+   "options": [
+    "147",
+    "155",
+    "140"
+   ],
+   "answer": 0
+  }
+ ]
+}

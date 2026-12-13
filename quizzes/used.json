@@ -1171,5 +1171,39 @@
    "Aus welchem Land stammt Chili con Carne? USA",
    "Aus welchem Land stammt der Caesar Salad? Mexiko"
   ]
+ },
+ {
+  "datum": "2026-12-13",
+  "thema": "Wissenschaft",
+  "datei": "quizzes/2026-12-13_wissenschaft.json",
+  "fragen": [
+   "Welches Gas brauchen wir zum Atmen? Sauerstoff",
+   "Wie viele Beine hat eine Spinne? 8",
+   "Wie heißt der Übergang von fest zu flüssig? Schmelzen",
+   "Welcher Planet hat den Großen Roten Fleck? Jupiter",
+   "Welches Organ bildet die Galle? Leber",
+   "In welcher Einheit misst man die Stromstärke? Ampere",
+   "Welches Element hat das Zeichen He? Helium",
+   "Welches ist das härteste natürliche Mineral? Diamant",
+   "Wie heißt das Kraftwerk der Zelle? Mitochondrium",
+   "Welches Element hat das Zeichen Sb? Antimon"
+  ]
+ },
+ {
+  "datum": "2026-12-13",
+  "thema": "Sport Regeln",
+  "datei": "quizzes/2026-12-13_sport.json",
+  "fragen": [
+   "Wie viele Spieler stehen im Tennis Einzel auf dem Platz? 2",
+   "Wie lange dauert eine Halbzeit im Fußball? 45 Minuten",
+   "Tennis: Wie viele Punkte zählt der erste gewonnene Ballwechsel? 15",
+   "Basketball: Wie viele Punkte zählt ein Korbleger? 2",
+   "Wie lang ist ein olympisches Schwimmbecken? 50 m",
+   "Golf: Wie heißt ein Schlag über Par? Bogey",
+   "Basketball: Wie viele Sekunden hat ein Angriff bis zum Wurf? 24",
+   "Wie viele Hürden hat der 110 m Hürdenlauf? 10",
+   "Bowling: Wie viele Punkte hat ein perfektes Spiel? 300",
+   "Snooker: Wie hoch ist das Maximum Break? 147"
+  ]
  }
 ]

@@ -1,0 +1,107 @@
+{
+ "title": "WISSENSCHAFTS QUIZ",
+ "subtitle": "Nur 1 % schaffen Level 10",
+ "music": "musik.mp3",
+ "questions": [
+  {
+   "type": "text",
+   "q": "Welches Gas brauchen wir zum Atmen?",
+   "options": [
+    "Stickstoff",
+    "Sauerstoff",
+    "Helium"
+   ],
+   "answer": 1
+  },
+  {
+   "type": "text",
+   "q": "Wie viele Beine hat eine Spinne?",
+   "options": [
+    "8",
+    "6",
+    "10"
+   ],
+   "answer": 0
+  },
+  {
+   "type": "text",
+   "q": "Wie heißt der Übergang von fest zu flüssig?",
+   "options": [
+    "Verdampfen",
+    "Sublimieren",
+    "Schmelzen"
+   ],
+   "answer": 2
+  },
+  {
+   "type": "text",
+   "q": "Welcher Planet hat den Großen Roten Fleck?",
+   "options": [
+    "Mars",
+    "Jupiter",
+    "Saturn"
+   ],
+   "answer": 1
+  },
+  {
+   "type": "text",
+   "q": "Welches Organ bildet die Galle?",
+   "options": [
+    "Leber",
+    "Niere",
+    "Milz"
+   ],
+   "answer": 0
+  },
+  {
+   "type": "text",
+   "q": "In welcher Einheit misst man die Stromstärke?",
+   "options": [
+    "Volt",
+    "Watt",
+    "Ampere"
+   ],
+   "answer": 2
+  },
+  {
+   "type": "text",
+   "q": "Welches Element hat das Zeichen He?",
+   "options": [
+    "Hafnium",
+    "Helium",
+    "Holmium"
+   ],
+   "answer": 1
+  },
+  {
+   "type": "text",
+   "q": "Welches ist das härteste natürliche Mineral?",
+   "options": [
+    "Diamant",
+    "Korund",
+    "Quarz"
+   ],
+   "answer": 0
+  },
+  {
+   "type": "text",
+   "q": "Wie heißt das Kraftwerk der Zelle?",
+   "options": [
+    "Ribosom",
+    "Zellkern",
+    "Mitochondrium"
+   ],
+   "answer": 2
+  },
+  {
+   "type": "text",
+   "q": "Welches Element hat das Zeichen Sb?",
+   "options": [
+    "Zinn",
+    "Antimon",
+    "Selen"
+   ],
+   "answer": 1
+  }
+ ]
+}
