@@ -1205,5 +1205,39 @@
    "Bowling: Wie viele Punkte hat ein perfektes Spiel? 300",
    "Snooker: Wie hoch ist das Maximum Break? 147"
   ]
+ },
+ {
+  "datum": "2026-12-14",
+  "thema": "Film",
+  "datei": "quizzes/2026-12-14_film.json",
+  "fragen": [
+   "Welche Hautfarbe hat der Hulk? Grün",
+   "Was für ein Tier ist King Kong? Gorilla",
+   "Welcher Superheld stammt vom Planeten Krypton? Superman",
+   "Wie heißt der Butler von Batman? Alfred",
+   "Wie heißt der Hammer von Thor? Mjölnir",
+   "Wie heißt die Stadt in „Die Monster AG“? Monstropolis",
+   "Wer spielt Iron Man in den Marvel Filmen? Robert Downey Jr.",
+   "Wie heißt der Mond in „Avatar“ (2009)? Pandora",
+   "Wer führte Regie bei „Titanic“ (1997)? James Cameron",
+   "Wie heißt der erste James Bond Film (1962)? Dr. No"
+  ]
+ },
+ {
+  "datum": "2026-12-14",
+  "thema": "Deutschland",
+  "datei": "quizzes/2026-12-14_deutschland.json",
+  "fragen": [
+   "Welche Stadt ist die Hauptstadt Deutschlands? Berlin",
+   "An welchem Meer liegt die Insel Rügen? Ostsee",
+   "Welcher Fluss fließt durch Hamburg? Elbe",
+   "In welchem Bundesland liegt Rostock? Mecklenburg-Vorpommern",
+   "Welcher Fluss fließt durch Frankfurt am Main? Main",
+   "In welcher Stadt steht der Zwinger? Dresden",
+   "Welche Stadt wird Fuggerstadt genannt? Augsburg",
+   "Welcher große Fluss entspringt im Schwarzwald? Donau",
+   "Welcher Kanal verbindet Nordsee und Ostsee? Nord-Ostsee-Kanal",
+   "Wie heißt der höchste Berg im Schwarzwald? Feldberg"
+  ]
  }
 ]

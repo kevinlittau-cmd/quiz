@@ -1,0 +1,107 @@
+{
+ "title": "FILM QUIZ",
+ "subtitle": "Nur 1 % schaffen Level 10",
+ "music": "musik.mp3",
+ "questions": [
+  {
+   "type": "text",
+   "q": "Welche Hautfarbe hat der Hulk?",
+   "options": [
+    "Blau",
+    "Grün",
+    "Grau"
+   ],
+   "answer": 1
+  },
+  {
+   "type": "text",
+   "q": "Was für ein Tier ist King Kong?",
+   "options": [
+    "Gorilla",
+    "Schimpanse",
+    "Orang-Utan"
+   ],
+   "answer": 0
+  },
+  {
+   "type": "text",
+   "q": "Welcher Superheld stammt vom Planeten Krypton?",
+   "options": [
+    "Batman",
+    "Flash",
+    "Superman"
+   ],
+   "answer": 2
+  },
+  {
+   "type": "text",
+   "q": "Wie heißt der Butler von Batman?",
+   "options": [
+    "Alfred",
+    "James",
+    "Robin"
+   ],
+   "answer": 0
+  },
+  {
+   "type": "text",
+   "q": "Wie heißt der Hammer von Thor?",
+   "options": [
+    "Excalibur",
+    "Gungnir",
+    "Mjölnir"
+   ],
+   "answer": 2
+  },
+  {
+   "type": "text",
+   "q": "Wie heißt die Stadt in „Die Monster AG“?",
+   "options": [
+    "Monsterhausen",
+    "Monstropolis",
+    "Schreckstadt"
+   ],
+   "answer": 1
+  },
+  {
+   "type": "text",
+   "q": "Wer spielt Iron Man in den Marvel Filmen?",
+   "options": [
+    "Chris Evans",
+    "Robert Downey Jr.",
+    "Chris Hemsworth"
+   ],
+   "answer": 1
+  },
+  {
+   "type": "text",
+   "q": "Wie heißt der Mond in „Avatar“ (2009)?",
+   "options": [
+    "Pandora",
+    "Endor",
+    "Arrakis"
+   ],
+   "answer": 0
+  },
+  {
+   "type": "text",
+   "q": "Wer führte Regie bei „Titanic“ (1997)?",
+   "options": [
+    "Steven Spielberg",
+    "Ridley Scott",
+    "James Cameron"
+   ],
+   "answer": 2
+  },
+  {
+   "type": "text",
+   "q": "Wie heißt der erste James Bond Film (1962)?",
+   "options": [
+    "Goldfinger",
+    "Dr. No",
+    "Feuerball"
+   ],
+   "answer": 1
+  }
+ ]
+}

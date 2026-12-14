@@ -1,0 +1,107 @@
+{
+ "title": "DEUTSCHLAND QUIZ",
+ "subtitle": "Nur 1 % schaffen Level 10",
+ "music": "musik.mp3",
+ "questions": [
+  {
+   "type": "text",
+   "q": "Welche Stadt ist die Hauptstadt Deutschlands?",
+   "options": [
+    "Bonn",
+    "Berlin",
+    "München"
+   ],
+   "answer": 1
+  },
+  {
+   "type": "text",
+   "q": "An welchem Meer liegt die Insel Rügen?",
+   "options": [
+    "Ostsee",
+    "Nordsee",
+    "Mittelmeer"
+   ],
+   "answer": 0
+  },
+  {
+   "type": "text",
+   "q": "Welcher Fluss fließt durch Hamburg?",
+   "options": [
+    "Weser",
+    "Rhein",
+    "Elbe"
+   ],
+   "answer": 2
+  },
+  {
+   "type": "text",
+   "q": "In welchem Bundesland liegt Rostock?",
+   "options": [
+    "Schleswig-Holstein",
+    "Mecklenburg-Vorpommern",
+    "Niedersachsen"
+   ],
+   "answer": 1
+  },
+  {
+   "type": "text",
+   "q": "Welcher Fluss fließt durch Frankfurt am Main?",
+   "options": [
+    "Main",
+    "Neckar",
+    "Mosel"
+   ],
+   "answer": 0
+  },
+  {
+   "type": "text",
+   "q": "In welcher Stadt steht der Zwinger?",
+   "options": [
+    "Leipzig",
+    "Potsdam",
+    "Dresden"
+   ],
+   "answer": 2
+  },
+  {
+   "type": "text",
+   "q": "Welche Stadt wird Fuggerstadt genannt?",
+   "options": [
+    "Augsburg",
+    "Regensburg",
+    "Ulm"
+   ],
+   "answer": 0
+  },
+  {
+   "type": "text",
+   "q": "Welcher große Fluss entspringt im Schwarzwald?",
+   "options": [
+    "Rhein",
+    "Donau",
+    "Elbe"
+   ],
+   "answer": 1
+  },
+  {
+   "type": "text",
+   "q": "Welcher Kanal verbindet Nordsee und Ostsee?",
+   "options": [
+    "Mittellandkanal",
+    "Main-Donau-Kanal",
+    "Nord-Ostsee-Kanal"
+   ],
+   "answer": 2
+  },
+  {
+   "type": "text",
+   "q": "Wie heißt der höchste Berg im Schwarzwald?",
+   "options": [
+    "Belchen",
+    "Feldberg",
+    "Kandel"
+   ],
+   "answer": 1
+  }
+ ]
+}
