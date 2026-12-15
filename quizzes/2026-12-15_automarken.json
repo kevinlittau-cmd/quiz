@@ -1,0 +1,107 @@
+{
+ "title": "AUTOMARKEN QUIZ",
+ "subtitle": "Nur 1 % schaffen Level 10",
+ "music": "musik.mp3",
+ "questions": [
+  {
+   "type": "text",
+   "q": "Welche Marke baut das Model Y?",
+   "options": [
+    "Ford",
+    "Tesla",
+    "Kia"
+   ],
+   "answer": 1
+  },
+  {
+   "type": "text",
+   "q": "Welche Marke baut den Astra?",
+   "options": [
+    "Opel",
+    "Volkswagen",
+    "Fiat"
+   ],
+   "answer": 0
+  },
+  {
+   "type": "text",
+   "q": "Welche Marke baut den Clio?",
+   "options": [
+    "Peugeot",
+    "Citroën",
+    "Renault"
+   ],
+   "answer": 2
+  },
+  {
+   "type": "text",
+   "q": "Welche Marke baut den Yaris?",
+   "options": [
+    "Nissan",
+    "Toyota",
+    "Mazda"
+   ],
+   "answer": 1
+  },
+  {
+   "type": "text",
+   "q": "Aus welchem Land kommt Suzuki?",
+   "options": [
+    "Südkorea",
+    "China",
+    "Japan"
+   ],
+   "answer": 2
+  },
+  {
+   "type": "text",
+   "q": "Welche Marke baut den Ibiza?",
+   "options": [
+    "Seat",
+    "Fiat",
+    "Škoda"
+   ],
+   "answer": 0
+  },
+  {
+   "type": "text",
+   "q": "Aus welchem Land kommt Aston Martin?",
+   "options": [
+    "USA",
+    "Italien",
+    "Großbritannien"
+   ],
+   "answer": 2
+  },
+  {
+   "type": "text",
+   "q": "Aus welchem Land kommt BYD?",
+   "options": [
+    "China",
+    "Südkorea",
+    "Japan"
+   ],
+   "answer": 0
+  },
+  {
+   "type": "text",
+   "q": "Welche Marke baut den Chiron?",
+   "options": [
+    "Pagani",
+    "Bugatti",
+    "Maserati"
+   ],
+   "answer": 1
+  },
+  {
+   "type": "text",
+   "q": "Aus welchem Land kommt Togg?",
+   "options": [
+    "Iran",
+    "Indien",
+    "Türkei"
+   ],
+   "answer": 2
+  }
+ ]
+}

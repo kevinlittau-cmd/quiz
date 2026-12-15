@@ -1239,5 +1239,39 @@
    "Welcher Kanal verbindet Nordsee und Ostsee? Nord-Ostsee-Kanal",
    "Wie heißt der höchste Berg im Schwarzwald? Feldberg"
   ]
+ },
+ {
+  "datum": "2026-12-15",
+  "thema": "Automarken",
+  "datei": "quizzes/2026-12-15_automarken.json",
+  "fragen": [
+   "Welche Marke baut das Model Y? Tesla",
+   "Welche Marke baut den Astra? Opel",
+   "Welche Marke baut den Clio? Renault",
+   "Welche Marke baut den Yaris? Toyota",
+   "Aus welchem Land kommt Suzuki? Japan",
+   "Welche Marke baut den Ibiza? Seat",
+   "Aus welchem Land kommt Aston Martin? Großbritannien",
+   "Aus welchem Land kommt BYD? China",
+   "Welche Marke baut den Chiron? Bugatti",
+   "Aus welchem Land kommt Togg? Türkei"
+  ]
+ },
+ {
+  "datum": "2026-12-15",
+  "thema": "Tiere",
+  "datei": "quizzes/2026-12-15_tiere.json",
+  "fragen": [
+   "Welches Tier gibt uns Wolle? Schaf",
+   "Welches Tier baut Dämme in Flüssen? Biber",
+   "Wo leben Kängurus in freier Natur? Australien",
+   "Wie heißt das männliche Schaf? Widder",
+   "Wie heißt die männliche Ente? Erpel",
+   "Wie viele Beine hat ein Skorpion? 8",
+   "Was ist eine Blindschleiche? Echse",
+   "Bei welchem Tier trägt das Männchen die Jungen aus? Seepferdchen",
+   "Wie heißt das Nest des Eichhörnchens? Kobel",
+   "Zu welcher Gruppe gehört der Koboldmaki? Primaten"
+  ]
  }
 ]

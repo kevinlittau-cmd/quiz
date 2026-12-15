@@ -1,0 +1,107 @@
+{
+ "title": "TIERWISSEN QUIZ",
+ "subtitle": "Nur 1 % schaffen Level 10",
+ "music": "musik.mp3",
+ "questions": [
+  {
+   "type": "text",
+   "q": "Welches Tier gibt uns Wolle?",
+   "options": [
+    "Schwein",
+    "Huhn",
+    "Schaf"
+   ],
+   "answer": 2
+  },
+  {
+   "type": "text",
+   "q": "Welches Tier baut Dämme in Flüssen?",
+   "options": [
+    "Biber",
+    "Otter",
+    "Dachs"
+   ],
+   "answer": 0
+  },
+  {
+   "type": "text",
+   "q": "Wo leben Kängurus in freier Natur?",
+   "options": [
+    "Afrika",
+    "Australien",
+    "Südamerika"
+   ],
+   "answer": 1
+  },
+  {
+   "type": "text",
+   "q": "Wie heißt das männliche Schaf?",
+   "options": [
+    "Widder",
+    "Eber",
+    "Hengst"
+   ],
+   "answer": 0
+  },
+  {
+   "type": "text",
+   "q": "Wie heißt die männliche Ente?",
+   "options": [
+    "Ganter",
+    "Hahn",
+    "Erpel"
+   ],
+   "answer": 2
+  },
+  {
+   "type": "text",
+   "q": "Wie viele Beine hat ein Skorpion?",
+   "options": [
+    "6",
+    "8",
+    "10"
+   ],
+   "answer": 1
+  },
+  {
+   "type": "text",
+   "q": "Was ist eine Blindschleiche?",
+   "options": [
+    "Schlange",
+    "Wurm",
+    "Echse"
+   ],
+   "answer": 2
+  },
+  {
+   "type": "text",
+   "q": "Bei welchem Tier trägt das Männchen die Jungen aus?",
+   "options": [
+    "Delfin",
+    "Seepferdchen",
+    "Qualle"
+   ],
+   "answer": 1
+  },
+  {
+   "type": "text",
+   "q": "Wie heißt das Nest des Eichhörnchens?",
+   "options": [
+    "Kobel",
+    "Horst",
+    "Wabe"
+   ],
+   "answer": 0
+  },
+  {
+   "type": "text",
+   "q": "Zu welcher Gruppe gehört der Koboldmaki?",
+   "options": [
+    "Nagetiere",
+    "Primaten",
+    "Beuteltiere"
+   ],
+   "answer": 1
+  }
+ ]
+}
