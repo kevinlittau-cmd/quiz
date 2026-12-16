@@ -1273,5 +1273,39 @@
    "Wie heißt das Nest des Eichhörnchens? Kobel",
    "Zu welcher Gruppe gehört der Koboldmaki? Primaten"
   ]
+ },
+ {
+  "datum": "2026-12-16",
+  "thema": "Geografie",
+  "datei": "quizzes/2026-12-16_geografie.json",
+  "fragen": [
+   "Welches dieser Länder ist eine Insel? Island",
+   "Auf welchem Kontinent liegt Marokko? Afrika",
+   "Zu welchem Land gehört die Insel Kreta? Griechenland",
+   "Welches Land grenzt an Portugal? Spanien",
+   "In welchem Land liegt der Vulkan Fuji? Japan",
+   "Welches Meer liegt vor Kroatien? Adria",
+   "Welches Meer liegt südlich vom Suezkanal? Rotes Meer",
+   "Welcher Fluss mündet bei Lissabon ins Meer? Tajo",
+   "Auf welcher Insel liegt Haiti? Hispaniola",
+   "Welches Land grenzt nur an Binnenstaaten? Usbekistan"
+  ]
+ },
+ {
+  "datum": "2026-12-16",
+  "thema": "Sprachen",
+  "datei": "quizzes/2026-12-16_sprachen.json",
+  "fragen": [
+   "Was heißt Buch auf Englisch? Book",
+   "Was heißt Freund auf Französisch? Ami",
+   "Was heißt Nacht auf Spanisch? Noche",
+   "Was heißt Milch auf Italienisch? Latte",
+   "Was heißt Schule auf Niederländisch? School",
+   "Was heißt Nein auf Russisch? Njet",
+   "Was heißt Hund auf Schwedisch? Hund",
+   "Was heißt Brot auf Türkisch? Ekmek",
+   "Was heißt Hund auf Japanisch? Inu",
+   "Was heißt Milch auf Finnisch? Maito"
+  ]
  }
 ]

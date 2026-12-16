@@ -1,0 +1,106 @@
+{
+ "title": "GEOGRAFIE QUIZ",
+ "subtitle": "Nur 1 % schaffen Level 10",
+ "questions": [
+  {
+   "type": "text",
+   "q": "Welches dieser Länder ist eine Insel?",
+   "options": [
+    "Polen",
+    "Island",
+    "Ungarn"
+   ],
+   "answer": 1
+  },
+  {
+   "type": "text",
+   "q": "Auf welchem Kontinent liegt Marokko?",
+   "options": [
+    "Afrika",
+    "Asien",
+    "Europa"
+   ],
+   "answer": 0
+  },
+  {
+   "type": "text",
+   "q": "Zu welchem Land gehört die Insel Kreta?",
+   "options": [
+    "Italien",
+    "Türkei",
+    "Griechenland"
+   ],
+   "answer": 2
+  },
+  {
+   "type": "text",
+   "q": "Welches Land grenzt an Portugal?",
+   "options": [
+    "Spanien",
+    "Frankreich",
+    "Italien"
+   ],
+   "answer": 0
+  },
+  {
+   "type": "text",
+   "q": "In welchem Land liegt der Vulkan Fuji?",
+   "options": [
+    "China",
+    "Indonesien",
+    "Japan"
+   ],
+   "answer": 2
+  },
+  {
+   "type": "text",
+   "q": "Welches Meer liegt vor Kroatien?",
+   "options": [
+    "Ägäis",
+    "Adria",
+    "Schwarzes Meer"
+   ],
+   "answer": 1
+  },
+  {
+   "type": "text",
+   "q": "Welches Meer liegt südlich vom Suezkanal?",
+   "options": [
+    "Schwarzes Meer",
+    "Kaspisches Meer",
+    "Rotes Meer"
+   ],
+   "answer": 2
+  },
+  {
+   "type": "text",
+   "q": "Welcher Fluss mündet bei Lissabon ins Meer?",
+   "options": [
+    "Ebro",
+    "Tajo",
+    "Douro"
+   ],
+   "answer": 1
+  },
+  {
+   "type": "text",
+   "q": "Auf welcher Insel liegt Haiti?",
+   "options": [
+    "Hispaniola",
+    "Kuba",
+    "Jamaika"
+   ],
+   "answer": 0
+  },
+  {
+   "type": "text",
+   "q": "Welches Land grenzt nur an Binnenstaaten?",
+   "options": [
+    "Mongolei",
+    "Usbekistan",
+    "Paraguay"
+   ],
+   "answer": 1
+  }
+ ]
+}

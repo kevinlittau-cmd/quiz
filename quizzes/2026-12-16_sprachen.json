@@ -1,0 +1,106 @@
+{
+ "title": "SPRACHEN QUIZ",
+ "subtitle": "Nur 1 % schaffen Level 10",
+ "questions": [
+  {
+   "type": "text",
+   "q": "Was heißt Buch auf Englisch?",
+   "options": [
+    "Book",
+    "Boot",
+    "Back"
+   ],
+   "answer": 0
+  },
+  {
+   "type": "text",
+   "q": "Was heißt Freund auf Französisch?",
+   "options": [
+    "Amigo",
+    "Amico",
+    "Ami"
+   ],
+   "answer": 2
+  },
+  {
+   "type": "text",
+   "q": "Was heißt Nacht auf Spanisch?",
+   "options": [
+    "Notte",
+    "Noche",
+    "Nuit"
+   ],
+   "answer": 1
+  },
+  {
+   "type": "text",
+   "q": "Was heißt Milch auf Italienisch?",
+   "options": [
+    "Latte",
+    "Leche",
+    "Lait"
+   ],
+   "answer": 0
+  },
+  {
+   "type": "text",
+   "q": "Was heißt Schule auf Niederländisch?",
+   "options": [
+    "Skola",
+    "School",
+    "Escola"
+   ],
+   "answer": 1
+  },
+  {
+   "type": "text",
+   "q": "Was heißt Nein auf Russisch?",
+   "options": [
+    "Nie",
+    "Ne",
+    "Njet"
+   ],
+   "answer": 2
+  },
+  {
+   "type": "text",
+   "q": "Was heißt Hund auf Schwedisch?",
+   "options": [
+    "Koira",
+    "Pes",
+    "Hund"
+   ],
+   "answer": 2
+  },
+  {
+   "type": "text",
+   "q": "Was heißt Brot auf Türkisch?",
+   "options": [
+    "Ekmek",
+    "Chleb",
+    "Kenyér"
+   ],
+   "answer": 0
+  },
+  {
+   "type": "text",
+   "q": "Was heißt Hund auf Japanisch?",
+   "options": [
+    "Neko",
+    "Inu",
+    "Tori"
+   ],
+   "answer": 1
+  },
+  {
+   "type": "text",
+   "q": "Was heißt Milch auf Finnisch?",
+   "options": [
+    "Piim",
+    "Tej",
+    "Maito"
+   ],
+   "answer": 2
+  }
+ ]
+}
