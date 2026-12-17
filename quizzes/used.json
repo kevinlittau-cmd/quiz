@@ -1307,5 +1307,39 @@
    "Was heißt Hund auf Japanisch? Inu",
    "Was heißt Milch auf Finnisch? Maito"
   ]
+ },
+ {
+  "datum": "2026-12-17",
+  "thema": "Allgemeinwissen",
+  "datei": "quizzes/2026-12-17_allgemeinwissen.json",
+  "fragen": [
+   "Wie viele Räder hat ein Dreirad? 3",
+   "Welche Farbe hat ein Rubin? Rot",
+   "Wie viele Jahre hat ein Jahrhundert? 100",
+   "Wie viele Stück sind ein Dutzend? 12",
+   "Wer schrieb „Pippi Langstrumpf“? Astrid Lindgren",
+   "Welche Währung hat Norwegen? Krone",
+   "Wer komponierte „Schwanensee“? Tschaikowski",
+   "Wer malte „Das Mädchen mit dem Perlenohrring“? Vermeer",
+   "Wer schrieb „Krieg und Frieden“? Tolstoi",
+   "Wie viele Kanten hat ein Oktaeder? 12"
+  ]
+ },
+ {
+  "datum": "2026-12-17",
+  "thema": "Hauptstädte",
+  "datei": "quizzes/2026-12-17_hauptstaedte.json",
+  "fragen": [
+   "Was ist die Hauptstadt von Luxemburg? Luxemburg",
+   "Was ist die Hauptstadt der Slowakei? Bratislava",
+   "Was ist die Hauptstadt von Litauen? Vilnius",
+   "Was ist die Hauptstadt von Malta? Valletta",
+   "Was ist die Hauptstadt von Saudi-Arabien? Riad",
+   "Was ist die Hauptstadt von Jordanien? Amman",
+   "Was ist die Hauptstadt von Bangladesch? Dhaka",
+   "Was ist die Hauptstadt vom Senegal? Dakar",
+   "Was ist die Hauptstadt von Aserbaidschan? Baku",
+   "Was ist die Hauptstadt von Tadschikistan? Duschanbe"
+  ]
  }
 ]

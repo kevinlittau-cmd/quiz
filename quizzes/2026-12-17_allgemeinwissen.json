@@ -1,0 +1,106 @@
+{
+ "title": "ALLGEMEINWISSEN QUIZ",
+ "subtitle": "Nur 1 % schaffen Level 10",
+ "questions": [
+  {
+   "type": "text",
+   "q": "Wie viele Räder hat ein Dreirad?",
+   "options": [
+    "2",
+    "4",
+    "3"
+   ],
+   "answer": 2
+  },
+  {
+   "type": "text",
+   "q": "Welche Farbe hat ein Rubin?",
+   "options": [
+    "Rot",
+    "Blau",
+    "Grün"
+   ],
+   "answer": 0
+  },
+  {
+   "type": "text",
+   "q": "Wie viele Jahre hat ein Jahrhundert?",
+   "options": [
+    "10",
+    "100",
+    "1000"
+   ],
+   "answer": 1
+  },
+  {
+   "type": "text",
+   "q": "Wie viele Stück sind ein Dutzend?",
+   "options": [
+    "12",
+    "10",
+    "20"
+   ],
+   "answer": 0
+  },
+  {
+   "type": "text",
+   "q": "Wer schrieb „Pippi Langstrumpf“?",
+   "options": [
+    "Erich Kästner",
+    "Michael Ende",
+    "Astrid Lindgren"
+   ],
+   "answer": 2
+  },
+  {
+   "type": "text",
+   "q": "Welche Währung hat Norwegen?",
+   "options": [
+    "Euro",
+    "Krone",
+    "Franken"
+   ],
+   "answer": 1
+  },
+  {
+   "type": "text",
+   "q": "Wer komponierte „Schwanensee“?",
+   "options": [
+    "Tschaikowski",
+    "Chopin",
+    "Mozart"
+   ],
+   "answer": 0
+  },
+  {
+   "type": "text",
+   "q": "Wer malte „Das Mädchen mit dem Perlenohrring“?",
+   "options": [
+    "Rembrandt",
+    "Rubens",
+    "Vermeer"
+   ],
+   "answer": 2
+  },
+  {
+   "type": "text",
+   "q": "Wer schrieb „Krieg und Frieden“?",
+   "options": [
+    "Dostojewski",
+    "Tolstoi",
+    "Tschechow"
+   ],
+   "answer": 1
+  },
+  {
+   "type": "text",
+   "q": "Wie viele Kanten hat ein Oktaeder?",
+   "options": [
+    "8",
+    "16",
+    "12"
+   ],
+   "answer": 2
+  }
+ ]
+}
