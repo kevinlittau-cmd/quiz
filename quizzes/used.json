@@ -1341,5 +1341,39 @@
    "Was ist die Hauptstadt von Aserbaidschan? Baku",
    "Was ist die Hauptstadt von Tadschikistan? Duschanbe"
   ]
+ },
+ {
+  "datum": "2026-12-18",
+  "thema": "Essen und Länder",
+  "datei": "quizzes/2026-12-18_essen.json",
+  "fragen": [
+   "Aus welchem Land stammt die Peking Ente? China",
+   "Aus welchem Land stammt die Weißwurst? Deutschland",
+   "Aus welchem Land stammt Souvlaki? Griechenland",
+   "Aus welchem Land stammt die Misosuppe? Japan",
+   "Aus welchem Land stammt der Aufstrich Vegemite? Australien",
+   "Aus welchem Land stammt die Süßigkeit Brigadeiro? Brasilien",
+   "Aus welchem Land stammt Masala Dosa? Indien",
+   "Aus welchem Land stammt der Eintopf Bigos? Polen",
+   "Aus welchem Land stammt Lomo Saltado? Peru",
+   "Aus welchem Land stammt Smalahove? Norwegen"
+  ]
+ },
+ {
+  "datum": "2026-12-18",
+  "thema": "Wissenschaft",
+  "datei": "quizzes/2026-12-18_wissenschaft.json",
+  "fragen": [
+   "Welches dieser Tiere ist ein Säugetier? Wal",
+   "Welche Farbe ergibt Blau gemischt mit Gelb? Grün",
+   "Was ist das chemische Zeichen für Stickstoff? N",
+   "Welcher Planet liegt zwischen Erde und Jupiter? Mars",
+   "In welcher Einheit misst man Energie? Joule",
+   "Welche Blutzellen transportieren Sauerstoff? Rote Blutkörperchen",
+   "Welches Element hat das chemische Zeichen S? Schwefel",
+   "Welcher Stern ist der Sonne am nächsten? Proxima Centauri",
+   "Wie heißt die SI Einheit der Lichtstärke? Candela",
+   "Welches Element hat das chemische Zeichen Cs? Cäsium"
+  ]
  }
 ]

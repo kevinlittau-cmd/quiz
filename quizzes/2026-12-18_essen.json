@@ -1,0 +1,106 @@
+{
+ "title": "ESSEN UND LÄNDER",
+ "subtitle": "Nur 1 % schaffen Level 10",
+ "questions": [
+  {
+   "type": "text",
+   "q": "Aus welchem Land stammt die Peking Ente?",
+   "options": [
+    "Japan",
+    "China",
+    "Thailand"
+   ],
+   "answer": 1
+  },
+  {
+   "type": "text",
+   "q": "Aus welchem Land stammt die Weißwurst?",
+   "options": [
+    "Deutschland",
+    "Österreich",
+    "Schweiz"
+   ],
+   "answer": 0
+  },
+  {
+   "type": "text",
+   "q": "Aus welchem Land stammt Souvlaki?",
+   "options": [
+    "Türkei",
+    "Italien",
+    "Griechenland"
+   ],
+   "answer": 2
+  },
+  {
+   "type": "text",
+   "q": "Aus welchem Land stammt die Misosuppe?",
+   "options": [
+    "China",
+    "Japan",
+    "Korea"
+   ],
+   "answer": 1
+  },
+  {
+   "type": "text",
+   "q": "Aus welchem Land stammt der Aufstrich Vegemite?",
+   "options": [
+    "Australien",
+    "Neuseeland",
+    "Irland"
+   ],
+   "answer": 0
+  },
+  {
+   "type": "text",
+   "q": "Aus welchem Land stammt die Süßigkeit Brigadeiro?",
+   "options": [
+    "Portugal",
+    "Argentinien",
+    "Brasilien"
+   ],
+   "answer": 2
+  },
+  {
+   "type": "text",
+   "q": "Aus welchem Land stammt Masala Dosa?",
+   "options": [
+    "Indien",
+    "Sri Lanka",
+    "Nepal"
+   ],
+   "answer": 0
+  },
+  {
+   "type": "text",
+   "q": "Aus welchem Land stammt der Eintopf Bigos?",
+   "options": [
+    "Tschechien",
+    "Polen",
+    "Ungarn"
+   ],
+   "answer": 1
+  },
+  {
+   "type": "text",
+   "q": "Aus welchem Land stammt Lomo Saltado?",
+   "options": [
+    "Chile",
+    "Peru",
+    "Bolivien"
+   ],
+   "answer": 1
+  },
+  {
+   "type": "text",
+   "q": "Aus welchem Land stammt Smalahove?",
+   "options": [
+    "Island",
+    "Schweden",
+    "Norwegen"
+   ],
+   "answer": 2
+  }
+ ]
+}
