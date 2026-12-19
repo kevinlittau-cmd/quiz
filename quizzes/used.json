@@ -1375,5 +1375,39 @@
    "Wie heißt die SI Einheit der Lichtstärke? Candela",
    "Welches Element hat das chemische Zeichen Cs? Cäsium"
   ]
+ },
+ {
+  "datum": "2026-12-19",
+  "thema": "Sport Regeln",
+  "datei": "quizzes/2026-12-19_sport.json",
+  "fragen": [
+   "Wie viele Tore sind ein Hattrick? 3",
+   "Darts: Wie viele Pfeile pro Aufnahme? 3",
+   "Golf: Wie heißt ein Schlag unter Par? Birdie",
+   "Volleyball (Halle): Ein Satz geht bis? 25",
+   "Eishockey: Wie lang ist eine kleine Strafe? 2 Minuten",
+   "Fußball: Wie lang ist die Verlängerung? 30 Minuten",
+   "Tischtennis: Aufschlagwechsel nach? 2 Punkten",
+   "Hochsprung: Raus nach wie vielen Fehlversuchen? 3 in Folge",
+   "NBA: Ausschluss nach wie vielen Fouls? 6 Fouls",
+   "Kugelstoßen Männer: Wie schwer ist die Kugel? 7,26 kg"
+  ]
+ },
+ {
+  "datum": "2026-12-19",
+  "thema": "Film",
+  "datei": "quizzes/2026-12-19_film.json",
+  "fragen": [
+   "Was jagt Scrat in „Ice Age“ ständig? Eine Eichel",
+   "Was für ein Tier ist Sid in „Ice Age“? Faultier",
+   "Wie heißt der Astronaut in „Toy Story“? Buzz Lightyear",
+   "Wie heißt Harry Potters Zauberschule? Hogwarts",
+   "Wie heißt der Bösewicht in „Der König der Löwen“? Scar",
+   "Welcher Hobbit ist die Hauptfigur in „Der Hobbit“? Bilbo Beutlin",
+   "Zeitmaschine in „Zurück in die Zukunft“? DeLorean",
+   "Wie hieß Darth Vader früher? Anakin Skywalker",
+   "Wer spielt die Hauptrolle in „Rocky“ (1976)? Sylvester Stallone",
+   "Wer führte Regie bei „Der Pate“ (1972)? Francis Ford Coppola"
+  ]
  }
 ]

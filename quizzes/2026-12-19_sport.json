@@ -1,0 +1,106 @@
+{
+ "title": "SPORT REGELN",
+ "subtitle": "Nur 1 % schaffen Level 10",
+ "questions": [
+  {
+   "type": "text",
+   "q": "Wie viele Tore sind ein Hattrick?",
+   "options": [
+    "2",
+    "3",
+    "4"
+   ],
+   "answer": 1
+  },
+  {
+   "type": "text",
+   "q": "Darts: Wie viele Pfeile pro Aufnahme?",
+   "options": [
+    "3",
+    "2",
+    "5"
+   ],
+   "answer": 0
+  },
+  {
+   "type": "text",
+   "q": "Golf: Wie heißt ein Schlag unter Par?",
+   "options": [
+    "Bogey",
+    "Eagle",
+    "Birdie"
+   ],
+   "answer": 2
+  },
+  {
+   "type": "text",
+   "q": "Volleyball (Halle): Ein Satz geht bis?",
+   "options": [
+    "21",
+    "25",
+    "30"
+   ],
+   "answer": 1
+  },
+  {
+   "type": "text",
+   "q": "Eishockey: Wie lang ist eine kleine Strafe?",
+   "options": [
+    "2 Minuten",
+    "5 Minuten",
+    "10 Minuten"
+   ],
+   "answer": 0
+  },
+  {
+   "type": "text",
+   "q": "Fußball: Wie lang ist die Verlängerung?",
+   "options": [
+    "20 Minuten",
+    "45 Minuten",
+    "30 Minuten"
+   ],
+   "answer": 2
+  },
+  {
+   "type": "text",
+   "q": "Tischtennis: Aufschlagwechsel nach?",
+   "options": [
+    "5 Punkten",
+    "2 Punkten",
+    "1 Punkt"
+   ],
+   "answer": 1
+  },
+  {
+   "type": "text",
+   "q": "Hochsprung: Raus nach wie vielen Fehlversuchen?",
+   "options": [
+    "3 in Folge",
+    "2 in Folge",
+    "4 in Folge"
+   ],
+   "answer": 0
+  },
+  {
+   "type": "text",
+   "q": "NBA: Ausschluss nach wie vielen Fouls?",
+   "options": [
+    "5 Fouls",
+    "7 Fouls",
+    "6 Fouls"
+   ],
+   "answer": 2
+  },
+  {
+   "type": "text",
+   "q": "Kugelstoßen Männer: Wie schwer ist die Kugel?",
+   "options": [
+    "6,50 kg",
+    "7,26 kg",
+    "8,00 kg"
+   ],
+   "answer": 1
+  }
+ ]
+}

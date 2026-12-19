@@ -1,0 +1,106 @@
+{
+ "title": "FILM QUIZ",
+ "subtitle": "Nur 1 % schaffen Level 10",
+ "questions": [
+  {
+   "type": "text",
+   "q": "Was jagt Scrat in „Ice Age“ ständig?",
+   "options": [
+    "Eine Erdbeere",
+    "Eine Eichel",
+    "Eine Kirsche"
+   ],
+   "answer": 1
+  },
+  {
+   "type": "text",
+   "q": "Was für ein Tier ist Sid in „Ice Age“?",
+   "options": [
+    "Faultier",
+    "Mammut",
+    "Säbelzahntiger"
+   ],
+   "answer": 0
+  },
+  {
+   "type": "text",
+   "q": "Wie heißt der Astronaut in „Toy Story“?",
+   "options": [
+    "Rex",
+    "Slinky",
+    "Buzz Lightyear"
+   ],
+   "answer": 2
+  },
+  {
+   "type": "text",
+   "q": "Wie heißt Harry Potters Zauberschule?",
+   "options": [
+    "Hogwarts",
+    "Durmstrang",
+    "Beauxbatons"
+   ],
+   "answer": 0
+  },
+  {
+   "type": "text",
+   "q": "Wie heißt der Bösewicht in „Der König der Löwen“?",
+   "options": [
+    "Mufasa",
+    "Scar",
+    "Rafiki"
+   ],
+   "answer": 1
+  },
+  {
+   "type": "text",
+   "q": "Welcher Hobbit ist die Hauptfigur in „Der Hobbit“?",
+   "options": [
+    "Frodo Beutlin",
+    "Samweis Gamdschie",
+    "Bilbo Beutlin"
+   ],
+   "answer": 2
+  },
+  {
+   "type": "text",
+   "q": "Zeitmaschine in „Zurück in die Zukunft“?",
+   "options": [
+    "DeLorean",
+    "Ford Mustang",
+    "Porsche 911"
+   ],
+   "answer": 0
+  },
+  {
+   "type": "text",
+   "q": "Wie hieß Darth Vader früher?",
+   "options": [
+    "Luke Skywalker",
+    "Anakin Skywalker",
+    "Obi-Wan Kenobi"
+   ],
+   "answer": 1
+  },
+  {
+   "type": "text",
+   "q": "Wer spielt die Hauptrolle in „Rocky“ (1976)?",
+   "options": [
+    "Bruce Willis",
+    "Arnold Schwarzenegger",
+    "Sylvester Stallone"
+   ],
+   "answer": 2
+  },
+  {
+   "type": "text",
+   "q": "Wer führte Regie bei „Der Pate“ (1972)?",
+   "options": [
+    "Francis Ford Coppola",
+    "Martin Scorsese",
+    "Sidney Lumet"
+   ],
+   "answer": 0
+  }
+ ]
+}
